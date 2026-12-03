@@ -2,104 +2,116 @@
   "analyses": [
     {
       "period_start": "2010-02-17T20:13:54+00:00",
-      "period_end": "2026-12-02T03:20:33",
-      "posts_analyzed": 712,
+      "period_end": "2026-12-03T07:47:39",
+      "posts_analyzed": 727,
       "provider": "rule",
-      "summary": "本期监测到最受关注的品牌为：Apple(137次提及)、Samsung(69次提及)、OnePlus(47次提及)、Xiaomi(40次提及)、Motorola(38次提及)。操作系统讨论热度：Android(113次)、HarmonyOS(16次)、iOS(15次)。热门讨论话题包括：launch、android、pro等。整体情感倾向：正面14%、负面4%、中性82%。",
+      "summary": "本期监测到最受关注的品牌为：Apple(144次提及)、Samsung(76次提及)、OnePlus(44次提及)、Xiaomi(41次提及)、Google(39次提及)。操作系统讨论热度：Android(117次)、iOS(16次)、HarmonyOS(15次)。热门讨论话题包括：launch、iphone、pro等。整体情感倾向：正面14%、负面3%、中性83%。",
       "hot_topics": [
         {
           "topic": "launch",
           "description": "Nokia launches DIY repairable budget Android phone",
           "heat": "high",
-          "count": 122
-        },
-        {
-          "topic": "android",
-          "description": "Google will allow only apps from verified developers to be installed on Android",
-          "heat": "high",
-          "count": 92
-        },
-        {
-          "topic": "pro",
-          "description": "Android Developer Verification: Threat masquerading as protection",
-          "heat": "high",
-          "count": 83
-        },
-        {
-          "topic": "google",
-          "description": "Google will allow only apps from verified developers to be installed on Android",
-          "heat": "high",
-          "count": 72
+          "count": 121
         },
         {
           "topic": "iphone",
           "description": "U.S. sues Apple, accusing it of maintaining an iPhone monopoly",
           "heat": "high",
-          "count": 72
+          "count": 90
+        },
+        {
+          "topic": "pro",
+          "description": "Android Developer Verification: Threat masquerading as protection",
+          "heat": "high",
+          "count": 90
+        },
+        {
+          "topic": "android",
+          "description": "Google will allow only apps from verified developers to be installed on Android",
+          "heat": "high",
+          "count": 88
+        },
+        {
+          "topic": "google",
+          "description": "Google will allow only apps from verified developers to be installed on Android",
+          "heat": "high",
+          "count": 71
         },
         {
           "topic": "smartphone",
           "description": "Mozilla to sell '$25' Firefox OS smartphones in India",
           "heat": "high",
-          "count": 70
+          "count": 69
+        },
+        {
+          "topic": "price",
+          "description": "Vivo V80 FE Launched With 7,000mAh Battery, 50-Megapixel Ultrawide Camera: Price",
+          "heat": "high",
+          "count": 64
+        },
+        {
+          "topic": "galaxy",
+          "description": "Apple's iPhone Duo Beats Samsung's Galaxy Z Fold 8 Series in Weekly Sales, Narro",
+          "heat": "high",
+          "count": 63
         },
         {
           "topic": "apple",
           "description": "U.S. sues Apple, accusing it of maintaining an iPhone monopoly",
           "heat": "high",
-          "count": 67
+          "count": 60
         },
         {
           "topic": "samsung",
-          "description": "Samsung Galaxy S25, S25 Ultra, A56, A36, A17, A07 and F17 Prices Reportedly Hike",
+          "description": "Apple's iPhone Duo Beats Samsung's Galaxy Z Fold 8 Series in Weekly Sales, Narro",
           "heat": "high",
-          "count": 61
-        },
-        {
-          "topic": "galaxy",
-          "description": "Nvidia, SpaceX Partner to Bring AI Data Centres Into Orbit With Kyber Galaxy",
-          "heat": "high",
-          "count": 57
-        },
-        {
-          "topic": "oneplus",
-          "description": "OnePlus Turbo 7 Series Confirmed to Launch in China This Month; Design and Featu",
-          "heat": "high",
-          "count": 57
+          "count": 60
         }
       ],
       "brand_sentiment": {
-        "Samsung": {
+        "Apple": {
           "sentiment": "positive",
-          "reason": "正面14条/负面3条/中性52条 (共69条提及)"
-        },
-        "iQOO": {
-          "sentiment": "positive",
-          "reason": "正面5条/负面2条/中性10条 (共17条提及)"
+          "reason": "正面20条/负面3条/中性121条 (共144条提及)"
         },
         "Xiaomi": {
           "sentiment": "positive",
-          "reason": "正面3条/负面1条/中性36条 (共40条提及)"
+          "reason": "正面4条/负面1条/中性36条 (共41条提及)"
         },
-        "Motorola": {
+        "Oppo": {
           "sentiment": "positive",
-          "reason": "正面5条/负面0条/中性33条 (共38条提及)"
-        },
-        "OnePlus": {
-          "sentiment": "positive",
-          "reason": "正面8条/负面1条/中性38条 (共47条提及)"
-        },
-        "Apple": {
-          "sentiment": "positive",
-          "reason": "正面19条/负面6条/中性112条 (共137条提及)"
+          "reason": "正面4条/负面1条/中性25条 (共30条提及)"
         },
         "Vivo": {
           "sentiment": "positive",
-          "reason": "正面3条/负面1条/中性24条 (共28条提及)"
+          "reason": "正面4条/负面0条/中性23条 (共27条提及)"
+        },
+        "Samsung": {
+          "sentiment": "positive",
+          "reason": "正面15条/负面3条/中性58条 (共76条提及)"
+        },
+        "OnePlus": {
+          "sentiment": "positive",
+          "reason": "正面9条/负面0条/中性35条 (共44条提及)"
+        },
+        "Tecno": {
+          "sentiment": "positive",
+          "reason": "正面1条/负面0条/中性2条 (共3条提及)"
         },
         "Google": {
-          "sentiment": "neutral",
-          "reason": "正面4条/负面4条/中性27条 (共35条提及)"
+          "sentiment": "positive",
+          "reason": "正面5条/负面4条/中性30条 (共39条提及)"
+        },
+        "Nothing": {
+          "sentiment": "positive",
+          "reason": "正面1条/负面0条/中性14条 (共15条提及)"
+        },
+        "iQOO": {
+          "sentiment": "positive",
+          "reason": "正面6条/负面1条/中性7条 (共14条提及)"
+        },
+        "Motorola": {
+          "sentiment": "positive",
+          "reason": "正面5条/负面0条/中性29条 (共34条提及)"
         },
         "Micromax": {
           "sentiment": "neutral",
@@ -107,69 +119,57 @@
         },
         "Nokia": {
           "sentiment": "positive",
-          "reason": "正面2条/负面0条/中性8条 (共10条提及)"
-        },
-        "Lava": {
-          "sentiment": "neutral",
-          "reason": "正面0条/负面0条/中性1条 (共1条提及)"
+          "reason": "正面1条/负面0条/中性8条 (共9条提及)"
         },
         "Realme": {
           "sentiment": "positive",
-          "reason": "正面2条/负面0条/中性19条 (共21条提及)"
-        },
-        "Oppo": {
-          "sentiment": "positive",
-          "reason": "正面3条/负面1条/中性20条 (共24条提及)"
-        },
-        "Tecno": {
-          "sentiment": "positive",
-          "reason": "正面1条/负面0条/中性0条 (共1条提及)"
+          "reason": "正面2条/负面0条/中性16条 (共18条提及)"
         },
         "Infinix": {
           "sentiment": "neutral",
           "reason": "正面0条/负面0条/中性1条 (共1条提及)"
         },
-        "Nothing": {
-          "sentiment": "positive",
-          "reason": "正面1条/负面0条/中性13条 (共14条提及)"
+        "Lava": {
+          "sentiment": "negative",
+          "reason": "正面0条/负面1条/中性0条 (共1条提及)"
         }
       },
       "key_insights": [
         "品牌声量前三：Apple, Samsung, OnePlus",
-        "讨论最热的关键词：launch, android, pro, google, iphone",
-        "OS 话题热度：Android, HarmonyOS, iOS"
+        "讨论最热的关键词：launch, iphone, pro, android, google",
+        "OS 话题热度：Android, iOS, HarmonyOS"
       ],
       "trending_keywords": [
         "launch",
-        "android",
-        "pro",
-        "google",
         "iphone",
+        "pro",
+        "android",
+        "google",
         "smartphone",
+        "price",
+        "galaxy",
         "apple",
         "samsung",
-        "galaxy",
         "oneplus",
-        "price",
         "series",
         "pixel",
-        "2026",
-        "launched"
+        "launched",
+        "officially"
       ],
       "id": 1
     },
     {
       "id": 1,
       "period_start": "2010-02-17T20:13:54+00:00",
-      "period_end": "2026-12-02T03:20:33",
-      "summary": "本期监测到最受关注的品牌为：Apple(137次提及)、Samsung(69次提及)、OnePlus(47次提及)、Xiaomi(40次提及)、Motorola(38次提及)。操作系统讨论热度：Android(113次)、HarmonyOS(16次)、iOS(15次)。热门讨论话题包括：launch、android、pro等。整体情感倾向：正面14%、负面4%、中性82%。",
-      "hot_topics": "[{\"topic\": \"launch\", \"description\": \"Nokia launches DIY repairable budget Android phone\", \"heat\": \"high\", \"count\": 122}, {\"topic\": \"android\", \"description\": \"Google will allow only apps from verified developers to be installed on Android\", \"heat\": \"high\", \"count\": 92}, {\"topic\": \"pro\", \"description\": \"Android Developer Verification: Threat masquerading as protection\", \"heat\": \"high\", \"count\": 83}, {\"topic\": \"google\", \"description\": \"Google will allow only apps from verified developers to be installed on Android\", \"heat\": \"high\", \"count\": 72}, {\"topic\": \"iphone\", \"description\": \"U.S. sues Apple, accusing it of maintaining an iPhone monopoly\", \"heat\": \"high\", \"count\": 72}, {\"topic\": \"smartphone\", \"description\": \"Mozilla to sell '$25' Firefox OS smartphones in India\", \"heat\": \"high\", \"count\": 70}, {\"topic\": \"apple\", \"description\": \"U.S. sues Apple, accusing it of maintaining an iPhone monopoly\", \"heat\": \"high\", \"count\": 67}, {\"topic\": \"samsung\", \"description\": \"Samsung Galaxy S25, S25 Ultra, A56, A36, A17, A07 and F17 Prices Reportedly Hike\", \"heat\": \"high\", \"count\": 61}, {\"topic\": \"galaxy\", \"description\": \"Nvidia, SpaceX Partner to Bring AI Data Centres Into Orbit With Kyber Galaxy\", \"heat\": \"high\", \"count\": 57}, {\"topic\": \"oneplus\", \"description\": \"OnePlus Turbo 7 Series Confirmed to Launch in China This Month; Design and Featu\", \"heat\": \"high\", \"count\": 57}]",
-      "brand_sentiment": "{\"Samsung\": {\"sentiment\": \"positive\", \"reason\": \"正面14条/负面3条/中性52条 (共69条提及)\"}, \"iQOO\": {\"sentiment\": \"positive\", \"reason\": \"正面5条/负面2条/中性10条 (共17条提及)\"}, \"Xiaomi\": {\"sentiment\": \"positive\", \"reason\": \"正面3条/负面1条/中性36条 (共40条提及)\"}, \"Motorola\": {\"sentiment\": \"positive\", \"reason\": \"正面5条/负面0条/中性33条 (共38条提及)\"}, \"OnePlus\": {\"sentiment\": \"positive\", \"reason\": \"正面8条/负面1条/中性38条 (共47条提及)\"}, \"Apple\": {\"sentiment\": \"positive\", \"reason\": \"正面19条/负面6条/中性112条 (共137条提及)\"}, \"Vivo\": {\"sentiment\": \"positive\", \"reason\": \"正面3条/负面1条/中性24条 (共28条提及)\"}, \"Google\": {\"sentiment\": \"neutral\", \"reason\": \"正面4条/负面4条/中性27条 (共35条提及)\"}, \"Micromax\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}, \"Nokia\": {\"sentiment\": \"positive\", \"reason\": \"正面2条/负面0条/中性8条 (共10条提及)\"}, \"Lava\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}, \"Realme\": {\"sentiment\": \"positive\", \"reason\": \"正面2条/负面0条/中性19条 (共21条提及)\"}, \"Oppo\": {\"sentiment\": \"positive\", \"reason\": \"正面3条/负面1条/中性20条 (共24条提及)\"}, \"Tecno\": {\"sentiment\": \"positive\", \"reason\": \"正面1条/负面0条/中性0条 (共1条提及)\"}, \"Infinix\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}, \"Nothing\": {\"sentiment\": \"positive\", \"reason\": \"正面1条/负面0条/中性13条 (共14条提及)\"}}",
-      "key_insights": "[\"品牌声量前三：Apple, Samsung, OnePlus\", \"讨论最热的关键词：launch, android, pro, google, iphone\", \"OS 话题热度：Android, HarmonyOS, iOS\"]",
-      "trending_keywords": "[\"launch\", \"android\", \"pro\", \"google\", \"iphone\", \"smartphone\", \"apple\", \"samsung\", \"galaxy\", \"oneplus\", \"price\", \"series\", \"pixel\", \"2026\", \"launched\"]",
-      "posts_analyzed": 712,
+      "period_end": "2026-12-03T07:47:39",
+      "summary": "本期监测到最受关注的品牌为：Apple(144次提及)、Samsung(76次提及)、OnePlus(44次提及)、Xiaomi(41次提及)、Google(39次提及)。操作系统讨论热度：Android(117次)、iOS(16次)、HarmonyOS(15次)。热门讨论话题包括：launch、iphone、pro等。整体情感倾向：正面14%、负面3%、中性83%。",
+      "hot_topics": "[{\"topic\": \"launch\", \"description\": \"Nokia launches DIY repairable budget Android phone\", \"heat\": \"high\", \"count\": 121}, {\"topic\": \"iphone\", \"description\": \"U.S. sues Apple, accusing it of maintaining an iPhone monopoly\", \"heat\": \"high\", \"count\": 90}, {\"topic\": \"pro\", \"description\": \"Android Developer Verification: Threat masquerading as protection\", \"heat\": \"high\", \"count\": 90}, {\"topic\": \"android\", \"description\": \"Google will allow only apps from verified developers to be installed on Android\", \"heat\": \"high\", \"count\": 88}, {\"topic\": \"google\", \"description\": \"Google will allow only apps from verified developers to be installed on Android\", \"heat\": \"high\", \"count\": 71}, {\"topic\": \"smartphone\", \"description\": \"Mozilla to sell '$25' Firefox OS smartphones in India\", \"heat\": \"high\", \"count\": 69}, {\"topic\": \"price\", \"description\": \"Vivo V80 FE Launched With 7,000mAh Battery, 50-Megapixel Ultrawide Camera: Price\", \"heat\": \"high\", \"count\": 64}, {\"topic\": \"galaxy\", \"description\": \"Apple's iPhone Duo Beats Samsung's Galaxy Z Fold 8 Series in Weekly Sales, Narro\", \"heat\": \"high\", \"count\": 63}, {\"topic\": \"apple\", \"description\": \"U.S. sues Apple, accusing it of maintaining an iPhone monopoly\", \"heat\": \"high\", \"count\": 60}, {\"topic\": \"samsung\", \"description\": \"Apple's iPhone Duo Beats Samsung's Galaxy Z Fold 8 Series in Weekly Sales, Narro\", \"heat\": \"high\", \"count\": 60}]",
+      "brand_sentiment": "{\"Apple\": {\"sentiment\": \"positive\", \"reason\": \"正面20条/负面3条/中性121条 (共144条提及)\"}, \"Xiaomi\": {\"sentiment\": \"positive\", \"reason\": \"正面4条/负面1条/中性36条 (共41条提及)\"}, \"Oppo\": {\"sentiment\": \"positive\", \"reason\": \"正面4条/负面1条/中性25条 (共30条提及)\"}, \"Vivo\": {\"sentiment\": \"positive\", \"reason\": \"正面4条/负面0条/中性23条 (共27条提及)\"}, \"Samsung\": {\"sentiment\": \"positive\", \"reason\": \"正面15条/负面3条/中性58条 (共76条提及)\"}, \"OnePlus\": {\"sentiment\": \"positive\", \"reason\": \"正面9条/负面0条/中性35条 (共44条提及)\"}, \"Tecno\": {\"sentiment\": \"positive\", \"reason\": \"正面1条/负面0条/中性2条 (共3条提及)\"}, \"Google\": {\"sentiment\": \"positive\", \"reason\": \"正面5条/负面4条/中性30条 (共39条提及)\"}, \"Nothing\": {\"sentiment\": \"positive\", \"reason\": \"正面1条/负面0条/中性14条 (共15条提及)\"}, \"iQOO\": {\"sentiment\": \"positive\", \"reason\": \"正面6条/负面1条/中性7条 (共14条提及)\"}, \"Motorola\": {\"sentiment\": \"positive\", \"reason\": \"正面5条/负面0条/中性29条 (共34条提及)\"}, \"Micromax\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}, \"Nokia\": {\"sentiment\": \"positive\", \"reason\": \"正面1条/负面0条/中性8条 (共9条提及)\"}, \"Realme\": {\"sentiment\": \"positive\", \"reason\": \"正面2条/负面0条/中性16条 (共18条提及)\"}, \"Infinix\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}, \"Lava\": {\"sentiment\": \"negative\", \"reason\": \"正面0条/负面1条/中性0条 (共1条提及)\"}}",
+      "key_insights": "[\"品牌声量前三：Apple, Samsung, OnePlus\", \"讨论最热的关键词：launch, iphone, pro, android, google\", \"OS 话题热度：Android, iOS, HarmonyOS\"]",
+      "trending_keywords": "[\"launch\", \"iphone\", \"pro\", \"android\", \"google\", \"smartphone\", \"price\", \"galaxy\", \"apple\", \"samsung\", \"oneplus\", \"series\", \"pixel\", \"launched\", \"officially\"]",
+      "posts_analyzed": 727,
       "provider": "rule",
-      "created_at": "2026-12-02 03:23:37"
+      "created_at": "2026-12-03 08:05:52"
     }
   ]
 }
