@@ -7,169 +7,169 @@
       "icon": "🤖",
       "name_cn": "安卓",
       "color": "#3DDC84",
-      "total_posts": 116,
+      "total_posts": 129,
       "sentiment": {
-        "positive": 15,
-        "negative": 4,
-        "neutral": 97
+        "positive": 16,
+        "negative": 5,
+        "neutral": 108
       },
       "sentiment_pct": {
-        "positive": 13,
-        "negative": 3,
+        "positive": 12,
+        "negative": 4,
         "neutral": 84
       },
       "top_brands": [
         {
           "name": "Google",
-          "count": 33
+          "count": 30
         },
         {
           "name": "Apple",
-          "count": 21
+          "count": 26
         },
         {
           "name": "Samsung",
-          "count": 9
+          "count": 8
+        },
+        {
+          "name": "iQOO",
+          "count": 4
         },
         {
           "name": "Motorola",
-          "count": 6
-        },
-        {
-          "name": "Oppo",
           "count": 4
         },
         {
-          "name": "OnePlus",
-          "count": 4
+          "name": "Vivo",
+          "count": 2
+        },
+        {
+          "name": "Nothing",
+          "count": 2
         },
         {
           "name": "Xiaomi",
-          "count": 3
-        },
-        {
-          "name": "Nokia",
-          "count": 1
+          "count": 2
         }
       ],
-      "summary": "📊 安卓生态今日共有 116 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 13% / 负面 3% / 中性 84%。\n🏷️ 热门品牌：Google、Apple、Samsung、Motorola、Oppo。\n🎮 【功能体验】共27条 — Inside ₹300Cr BIG BOSS !；The Indian Secret Behind GTA 6 !；Don’t Buy TV Before Watching this Video !等27条相关报道\n🆕 【新品发布】共20条 — Android、iOS、BGMI发布（印度）；Android、iOS、BGMI发布功能（印度）；Android、BGMI发布等20条相关报道\n🔄 【系统更新】共18条 — iOS 26.3、iOS 26、苹果终于有望修复手机；一加、ColorOS更新稳定版（印度）；Android测试版等18条相关报道\n📊 【市场数据】共5条 — Android相关动态；Pixel相关动态；Android相关动态等5条相关报道\n🔐 【安全隐私】共1条 — Android 16、摩托罗拉、Android推送手机\n🐛 【问题反馈】共2条 — Pixel修复；谷歌、Pixel手机\n🔥 关注焦点：谷歌、Pixel相关动态；谷歌、Pixel相关动态；谷歌、Pixel相关动态",
+      "summary": "📊 安卓生态今日共有 129 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 12% / 负面 4% / 中性 84%。\n🏷️ 热门品牌：Google、Apple、Samsung、iQOO、Motorola。\n🎮 【功能体验】共25条 — I Tried North Korea's Software !；₹500 vs ₹16Cr Helicopter !；功能等25条相关报道\n🆕 【新品发布】共21条 — 手机；苹果、华为、鸿蒙发布；Android 17、摩托罗拉、Android发布手机等21条相关报道\n🔄 【系统更新】共16条 — Android、iPhone升级手机（印度）；Nothing、Nothing OS推送；三星、One UI升级功能等16条相关报道\n📊 【市场数据】共4条 — Pixel相关动态；Android相关动态；Android平板等4条相关报道\n🐛 【问题反馈】共2条 — Android、iOS修复；谷歌、Pixel手机\n🔥 关注焦点：谷歌、Android相关动态；Android相关动态；Android相关动态",
       "highlights": [
         {
           "category": "🎮 功能体验",
-          "title": "Inside ₹300Cr BIG BOSS !",
-          "title_cn": "Inside ₹300Cr BIG BOSS !",
+          "title": "I Tried North Korea's Software !",
+          "title_cn": "I Tried North Korea's Software !",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=9ATl4SSFrmQ"
+          "url": "https://www.youtube.com/watch?v=sbjTmG6hsnw"
         },
         {
           "category": "🎮 功能体验",
-          "title": "The Indian Secret Behind GTA 6 !",
-          "title_cn": "The Indian Secret Behind GTA 6 !",
+          "title": "₹500 vs ₹16Cr Helicopter !",
+          "title_cn": "₹500 vs ₹16Cr Helicopter !",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=YSnt5yGm3fA"
+          "url": "https://www.youtube.com/watch?v=BpRQhFoaLas"
         },
         {
           "category": "🎮 功能体验",
-          "title": "Don’t Buy TV Before Watching this Video !",
-          "title_cn": "Don’t Buy TV Before Watching this Video !",
+          "title": "GTA 6 Gameplay - 50 NEW Features!",
+          "title_cn": "功能",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=DOgcVobKyx0"
+          "url": "https://www.youtube.com/watch?v=tuHnkvdytCY"
         },
         {
           "category": "🎮 功能体验",
-          "title": "10 Phone Tricks to Improve Your Health !",
-          "title_cn": "手机",
+          "title": "Stop Paying for These 10 Software!",
+          "title_cn": "Stop Paying for These 10 Software!",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=OhVPG46kT1k"
+          "url": "https://www.youtube.com/watch?v=UkLl4K_pmTU"
         },
         {
           "category": "🎮 功能体验",
-          "title": "150 Secret Details of GTA 6 !",
-          "title_cn": "150 Secret Details of GTA 6 !",
+          "title": "Best Recharge Plans to Buy in 2027 !",
+          "title_cn": "Best Recharge Plans to Buy in 2027 !",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=dUrEWsKj_Ow"
+          "url": "https://www.youtube.com/watch?v=ZnXRz78d5-w"
         },
         {
           "category": "🎮 功能体验",
-          "title": "7 Aadhar Card Secrets Nobody Knows !",
-          "title_cn": "7 Aadhar Card Secrets Nobody Knows !",
+          "title": "Inside ₹3,700Cr Avengers Doomsday Movie !",
+          "title_cn": "Inside ₹3,700Cr Avengers Doomsday Movie !",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=N-z-o5iRcXI"
+          "url": "https://www.youtube.com/watch?v=EogNhNaRllw"
         },
         {
           "category": "🎮 功能体验",
-          "title": "240Hz OLED | 10,000mAh | 8 Elite Gen 5 - Even has LINUX ....BEST Mini Tablet?",
+          "title": "240Hz OLED Mini Tablet w/ 10,000 mAh, Flagship SOC & Insane Multi Tasking!",
           "title_cn": "平板",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=ILfvzTXPlNQ"
+          "url": "https://www.youtube.com/shorts/Tg9zOj5wIGQ"
+        },
+        {
+          "category": "🆕 新品发布",
+          "title": "iQOO 16s Multitasking: Mac Features on a Phone?",
+          "title_cn": "手机",
+          "source": "youtube",
+          "url": "https://www.youtube.com/shorts/Yf6av-NwAK4"
         },
         {
           "category": "🎮 功能体验",
-          "title": "Motorola Signature 27  - A True Android Flagship?",
-          "title_cn": "摩托罗拉、Android相关动态",
+          "title": "Pixel 11 Pro Fold Review - It's almost 90% there",
+          "title_cn": "Pixel相关动态",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=1TGIfC5vapU"
+          "url": "https://www.youtube.com/watch?v=qJSFkQWKfOI"
         },
         {
-          "category": "🆕 新品发布",
-          "title": "BGMI Air Launched in India for Android and iOS with a Smaller Download Size and Cross-Play Support",
-          "title_cn": "Android、iOS、BGMI发布（印度）",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXBZdks3OUk0ZHhpa2IycUJ6dGE3eHNJa3Q0cFhudkd2a3AwZTIzYWlGZy00UEpZYkdGVE9Ic1lmV0VKWC1JdGdTbFJXQUtzeE11bHJnbGVDX1hqOEdJYkw1MW51Z3BGTzh1XzFqblFyT3l3U21ic1g1YWppWDFtSHBB?oc=5"
-        },
-        {
-          "category": "🆕 新品发布",
-          "title": "BGMI Air Launches In India For Android And iOS: Features, Download Size, System Requirements, More",
-          "title_cn": "Android、iOS、BGMI发布功能（印度）",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeDR0aTR1UXZWdXJJSlBuTFBKamd5TU0teUxKR0MxU0FjUTRxNG9BWHJHUEJja3g4MnRvcnotck5rSlcwejZVT2NaZ00yWktzZjNuWVhxMHdtSE5VMlp4Ulp2c0MyUXBKbWFUb3RyWG9wRlF4dmFmVUhVbkUtWXI1MmRKNmFEWTNRVFdJYlpmLUZGODZSREVoQzF3MHRyVEYzQjZYVVl2Tm4xR2VMV0g5MjZBSUFsT2VncmhpV1I0QXhTa0s4YlBoa0tyeWFzbmwtLVJFaFFjaHRNOURZUE42Vm1SdkVWZGdJ0gHuAUFVX3lxTFBqU3czQldsOURVTXN3Qlg2OUY0N2VBbkUwTUo1bmNRdE1DbWRvN29BeG1zSThlQVlvVUtSSUl0bC1ZbVZ5VUFFQ0dSZjN3NGs2SVNGbDZsT21xVFoyM1R6UmpxR3BCSjQ5dVRhUW1qX2lvVzNzdEViWjF5dkhBV29QVks3V3N1ZF9rQzlBWk5yTUJJRWhwZ3kwTnd3SVlKcnFuMmE1S2xDZV9kcEN5VW0wNU9TcnlCRjhESlZJS2dzcmh3VG9IVFlPUHlrdmJfVER1VDhVaUU3T0VrM0FmcTJ6X1VMQUhIX05Cb0dJeWc?oc=5"
+          "category": "🎮 功能体验",
+          "title": "Fitbit Air Review | Fitness Tracker | The Good & Bad",
+          "title_cn": "Fitbit Air Review | Fitness Tracker | The Good & B...",
+          "source": "youtube",
+          "url": "https://www.youtube.com/watch?v=Xa_TLtuHB8Y"
         }
       ],
       "top_posts": [
         {
-          "title": "Accidental Google Pixel Lock Screen Bypass",
-          "title_cn": "谷歌、Pixel相关动态",
-          "url": "https://bugs.xdavidhu.me/google/2022/11/10/accidental-70k-google-pixel-lock-screen-bypass/",
+          "title": "Google will allow only apps from verified developers to be installed on Android",
+          "title_cn": "谷歌、Android相关动态",
+          "url": "https://9to5google.com/2025/08/25/android-apps-developer-verification/",
           "source": "hackernews",
-          "score": 1592,
-          "author": "BXWPU",
-          "published_at": "2022-11-10T11:11:26+00:00"
+          "score": 3050,
+          "author": "kotaKat",
+          "published_at": "2025-08-25T18:18:18+00:00"
         },
         {
-          "title": "Cops say criminals use a Google Pixel with GrapheneOS – I say that's freedom",
-          "title_cn": "谷歌、Pixel相关动态",
-          "url": "https://www.androidauthority.com/why-i-use-grapheneos-on-pixel-3575477/",
+          "title": "Keep Android Open",
+          "title_cn": "Android相关动态",
+          "url": "http://keepandroidopen.org/",
           "source": "hackernews",
-          "score": 639,
-          "author": "pabs3",
-          "published_at": "2025-07-23T13:17:38+00:00"
+          "score": 2693,
+          "author": "LorenDB",
+          "published_at": "2025-10-29T04:03:41+00:00"
         },
         {
-          "title": "Google Pixel 6 and Pixel 6 Pro",
-          "title_cn": "谷歌、Pixel相关动态",
-          "url": "https://store.google.com/category/phones?hl=en-US",
+          "title": "Keep Android Open",
+          "title_cn": "Android相关动态",
+          "url": "https://f-droid.org/2026/02/20/twif.html",
           "source": "hackernews",
-          "score": 577,
-          "author": "mikeevans",
-          "published_at": "2021-10-19T17:59:01+00:00"
+          "score": 2258,
+          "author": "LorenDB",
+          "published_at": "2026-02-20T17:58:51+00:00"
         },
         {
-          "title": "Google Pixel 9 Pro",
-          "title_cn": "谷歌、Pixel相关动态",
-          "url": "https://store.google.com/us/product/pixel_9_pro?hl=en-US",
+          "title": "Nokia launches DIY repairable budget Android phone",
+          "title_cn": "Android发布手机",
+          "url": "https://www.theguardian.com/technology/2023/feb/25/nokia-launches-diy-repairable-budget-android-phone",
           "source": "hackernews",
-          "score": 514,
-          "author": "ksec",
-          "published_at": "2024-08-13T17:08:20+00:00"
+          "score": 1792,
+          "author": "mmastrac",
+          "published_at": "2023-02-25T17:09:54+00:00"
         },
         {
-          "title": "Google Pixel 6 still freezes when calling Emergency Services",
-          "title_cn": "谷歌、Pixel相关动态",
-          "url": "https://old.reddit.com/r/GooglePixel/comments/x5ea32/life_and_death_down_to_a_software_glitch/",
+          "title": "Android Developer Verification: Threat masquerading as protection",
+          "title_cn": "Android相关动态",
+          "url": "https://f-droid.org/2026/07/01/adv-malware.html",
           "source": "hackernews",
-          "score": 504,
-          "author": "curiousgal",
-          "published_at": "2022-09-04T14:24:35+00:00"
+          "score": 1734,
+          "author": "drewfax",
+          "published_at": "2026-07-02T03:00:15+00:00"
         }
       ]
     },
@@ -178,165 +178,153 @@
       "icon": "🍎",
       "name_cn": "苹果 iOS",
       "color": "#007AFF",
-      "total_posts": 51,
+      "total_posts": 70,
       "sentiment": {
-        "positive": 9,
-        "negative": 3,
-        "neutral": 39
+        "positive": 5,
+        "negative": 1,
+        "neutral": 64
       },
       "sentiment_pct": {
-        "positive": 18,
-        "negative": 6,
-        "neutral": 76
+        "positive": 7,
+        "negative": 1,
+        "neutral": 91
       },
       "top_brands": [
         {
           "name": "Apple",
-          "count": 50
+          "count": 68
         },
         {
           "name": "Samsung",
-          "count": 4
+          "count": 3
         },
         {
-          "name": "Xiaomi",
-          "count": 2
-        },
-        {
-          "name": "Infinix",
-          "count": 2
+          "name": "Motorola",
+          "count": 3
         },
         {
           "name": "Realme",
           "count": 1
-        },
-        {
-          "name": "iQOO",
-          "count": 1
-        },
-        {
-          "name": "Motorola",
-          "count": 1
         }
       ],
-      "summary": "📊 苹果 iOS生态今日共有 51 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 18% / 负面 6% / 中性 76%。\n🏷️ 热门品牌：Apple、Samsung、Xiaomi、Infinix、Realme。\n🆕 【新品发布】共16条 — 真我、iPhone发布手机；三星、小米、iPhone发布手机；Android、iOS、BGMI发布（印度）等16条相关报道\n🔄 【系统更新】共10条 — iOS 26.3、iOS 26、苹果终于有望修复手机；三星、iPhone、Galaxy S26更新智能手机；iOS 27、iOS相关动态等10条相关报道\n🎮 【功能体验】共7条 — iOS 27、Android、iOS手机；苹果相关动态；苹果、iPhone手机（印度）等7条相关报道\n📊 【市场数据】共3条 — iPhone手机；iPhone手机；苹果、iPhone手机\n🐛 【问题反馈】共1条 — iPhone手机\n🔥 关注焦点：iPhone手机；iPhone手机；iPhone手机",
+      "summary": "📊 苹果 iOS生态今日共有 70 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 7% / 负面 1% / 中性 92%。\n🏷️ 热门品牌：Apple、Samsung、Motorola、Realme。\n🆕 【新品发布】共17条 — 苹果、华为、鸿蒙发布；iOS 27、苹果、iOS正式宣布手机；三星、iPhone、Galaxy S26即将发布智能手机等17条相关报道\n🎮 【功能体验】共13条 — Android、iOS、XChat即将登陆加密聊天；苹果、iPhone手机（印度）；iPhone手机等13条相关报道\n📊 【市场数据】共1条 — iPhone手机（印度）\n🔐 【安全隐私】共1条 — iPhone手机\n🔄 【系统更新】共3条 — iPhone手机；iOS 27、苹果、iOS升级；谷歌、Android、iOS升级\n🐛 【问题反馈】共1条 — Android、iOS修复\n🔥 关注焦点：苹果、iPhone手机；苹果、iPhone手机；Android、iOS修复",
       "highlights": [
         {
           "category": "🆕 新品发布",
-          "title": "iQOO 16 India Launch, realme 17 Ultra Camera, iPhone 20 Pro First Look,Redmi Note 18 Coming-#TTN1803",
-          "title_cn": "真我、iPhone发布手机",
-          "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=U99CuapiK-o"
+          "title": "[News] Huawei to Launch HarmonyOS Next Today, Confronting Apple’s iOS and Android",
+          "title_cn": "苹果、华为、鸿蒙发布",
+          "source": "official",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3R5bmpvMUdxY0tLUmM0aUE3MFc1eU9pd1B6SUZnbWppT2JwZC0tOXFqOWdsUzRzR3ZONDJaSzNYZ3g1MHpSdk5LS0lDX3ktMlFSTldZWjBWcDJlYm1zdGJsNXhjS1ZWOW4tbTBMRm1GVDFna2NwWGdzMW9ZTGJJNnJLc01BMVhyNS1iNzgyMzltazBsN2ZTdE1ld01ROWl4Y2N5NU1TVng1RjlqNGY0VUxHM3M4OU0tVk4yb2lR?oc=5"
         },
         {
           "category": "🆕 新品发布",
-          "title": "Xiaomi 18T India Launch?, iPhone 20 Pro Crazy 😲, Samsung Z Flex, Free AI For All?,Meta Down-#TTN1807",
-          "title_cn": "三星、小米、iPhone发布手机",
-          "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=kHZ2COol8M8"
-        },
-        {
-          "category": "🆕 新品发布",
-          "title": "BGMI Air Launched in India for Android and iOS with a Smaller Download Size and Cross-Play Support",
-          "title_cn": "Android、iOS、BGMI发布（印度）",
+          "title": "Apple officially announces iOS 27, the next major iPhone update",
+          "title_cn": "iOS 27、苹果、iOS正式宣布手机",
           "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXBZdks3OUk0ZHhpa2IycUJ6dGE3eHNJa3Q0cFhudkd2a3AwZTIzYWlGZy00UEpZYkdGVE9Ic1lmV0VKWC1JdGdTbFJXQUtzeE11bHJnbGVDX1hqOEdJYkw1MW51Z3BGTzh1XzFqblFyT3l3U21ic1g1YWppWDFtSHBB?oc=5"
-        },
-        {
-          "category": "🆕 新品发布",
-          "title": "BGMI Air Launches In India For Android And iOS: Features, Download Size, System Requirements, More",
-          "title_cn": "Android、iOS、BGMI发布功能（印度）",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeDR0aTR1UXZWdXJJSlBuTFBKamd5TU0teUxKR0MxU0FjUTRxNG9BWHJHUEJja3g4MnRvcnotck5rSlcwejZVT2NaZ00yWktzZjNuWVhxMHdtSE5VMlp4Ulp2c0MyUXBKbWFUb3RyWG9wRlF4dmFmVUhVbkUtWXI1MmRKNmFEWTNRVFdJYlpmLUZGODZSREVoQzF3MHRyVEYzQjZYVVl2Tm4xR2VMV0g5MjZBSUFsT2VncmhpV1I0QXhTa0s4YlBoa0tyeWFzbmwtLVJFaFFjaHRNOURZUE42Vm1SdkVWZGdJ0gHuAUFVX3lxTFBqU3czQldsOURVTXN3Qlg2OUY0N2VBbkUwTUo1bmNRdE1DbWRvN29BeG1zSThlQVlvVUtSSUl0bC1ZbVZ5VUFFQ0dSZjN3NGs2SVNGbDZsT21xVFoyM1R6UmpxR3BCSjQ5dVRhUW1qX2lvVzNzdEViWjF5dkhBV29QVks3V3N1ZF9rQzlBWk5yTUJJRWhwZ3kwTnd3SVlKcnFuMmE1S2xDZV9kcEN5VW0wNU9TcnlCRjhESlZJS2dzcmh3VG9IVFlPUHlrdmJfVER1VDhVaUU3T0VrM0FmcTJ6X1VMQUhIX05Cb0dJeWc?oc=5"
-        },
-        {
-          "category": "🔄 系统更新",
-          "title": "Apple iOS 26.3 update could finally fix the biggest problem in iPhone and Android messaging that users ha",
-          "title_cn": "iOS 26.3、iOS 26、苹果终于有望修复手机",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNd0U4TU1RSHNybjNvWUc2YXAxaG8wN1U0YVcxaUFpMV9obW9jLWxWSjRuenBWRGNQNHJQbEJoU3FsaXlIdUNmTWdaa0RuT0JrWThfd2x0a3JlaHhTOElOeDVSN0prUDY3Szh6dkxPQkxtZHVYWm1pY0pwN0NNYnJiMWY3VnAybW5JU1l4blRQRnlNdFNRSzdzZmFkVzhRZHN3aXdfYkNnWlpIay1sbEwwRDAtX3FSQUFpbjQ2MER0UlA1WnNxRzJaaG9JR0F2NVQ1M0Fjcm0zektJdHEteUlrUXprRUtqNFVHRWFCckJsSGpqSGtxRzBxQm9rVFplTDdQdGtSbzF2ak95ZnhDalVfT25URzVkWGg0QWtwa0p3QUp0SEZGS3BqZHpENW9md1A0Z0VDUl82SW4wQjhWTEHSAcMCQVVfeXFMT3BHSGZqVWRtWVZWTkZ3Skx1MjBveElmUlN4RkM3VlE0NjZ5QXliUnhESHpwNmJtUGRzbnJCRXh2eWlKQ3ZzN1dlWTBCTWpMRDZ0S0tNbGV5WDZjYmZtakRLcXFCc28yVlpzWkx5MFV2Q2IyanAxdEpCcWotaWFHNWR0NG5MYk50eFppdWJkSU5Zb284MjFaRWJJWThZS3dYVVltdTBzN09TSk8zVDRqeEItTDFOcC1yVUhlcmFuWV84bGhpNWlkODlVRjNaTjNFbDlOMmt0VGRFMVhxTnJpNlJzVjBsa2hHUExqN0xXZ3NYWHNRa1U1YXJYanhNQWRHTEtnZ2VQN0QwSnVGSk9LTkRYU2g4R0tacU8yWVVsd2JoeHF3a1JwY0RYaGpOUGY0bTNhX3RRbzZ2bHpVdHViZmJ4dUE?oc=5"
-        },
-        {
-          "category": "🆕 新品发布",
-          "title": "Upcoming Smartphone Launches In India (September 2026): iPhone 18 Pro, iPhone Ultra, Infinix Hot 70 Pro 5G+, Galaxy S26 FE & Others",
-          "title_cn": "传音、iPhone、Galaxy S26发布智能手机（印度）",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOTdYTVdndm9JcFVJWUxxWDdJYkRPWW5CSDkzUnVfUHlrWGVMWjR5UjlaZ19NbGtianJ1ZmJnVzktV1V5bDFpUjh5UlE4LVZGTzV4azl6a0pMdTFIa2dVd1BibFp1Nndhc0VTWF92TjRiWFY2YlIzdllOUlVDVDlaNVJqYVRjc1BwLVVSUVFSX1V2d3NvSUxWMFM3RkFFXzJJOUJyc0pNdk9qcHdodC1sTTVQQlAxQXBvaE5KbTBORGVXUk5UT0Z5LVAyWjQ5cDIyTk9tN0hqYnVxaHpmMm5veDQ1SXJGNUZRdmZN?oc=5"
-        },
-        {
-          "category": "🔄 系统更新",
-          "title": "Best Smartphones With 5 or More Years of Software Updates: Samsung Galaxy S26 Ultra, iPhone 18 Pro and Mo...",
-          "title_cn": "三星、iPhone、Galaxy S26更新智能手机",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQllCZzRfNWt2YVZoVHczOTlwMF9xd1pFM19CTXFrUlpjeVZXMERhcFl1LVpIcGcxQS1PZFladm5IZEJ2MDFhSzZZakNXOC12ZjVYazBZcWlmV01veVBsYjBOZnN0ZWJZOXlpU0VseWlIYnNOQkJMNTZBUjZKamZ6LXFCelh1Wm85Xy10REVSeHJMcTE1WkdtTFI2WnE0U0J4SnFuYnN0aFJHNkhXQXZ2cElaYVA5OHBhaWZpV1EyWE55SjZCYTJ0eXI5anVaa0lCTWhGVXB4bWdBdURyWXdKcng2ME4zNnBtN0ZYNWxDNE5OQU1WVHkwSHh0MHMyMUHSAYQCQVVfeXFMT2JVYlpCQzVxTmhldjlxOHN6Mm9uTFREZFA0RmozZTV3RDYzb0ZzVXdsanJUWWxCSkk3RVNzRGRYdEhpLWhQZ1FmY1pETDNRMjJ2NmJBWnFqNS12TFRWZExyMGFzN3V4bXAzSWp0R1BRblplOG9LdG1PRmZWZDdlazVtcWlCTi1MUFgtMW8xRUs0TUVZb2lfVG1CZ2lHVlAyVDEzT3pDWjl5M21hcFhfMlg2UFIzZTVyaE41T2pVMWgxSE1LcTJvRnU1X1QzY2VQcjdLVnVRQ0RtOWNBUXFNaUlvYVRiUVN0MW56ZWtzQjEwQktqeFBGQjI3S2ZBMnFhVERqeFE?oc=5"
-        },
-        {
-          "category": "🆕 新品发布",
-          "title": "KRAFTON announces BGMI Air for Android and iOS: Launch date, download size and features",
-          "title_cn": "Android、iOS、BGMI宣布功能",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDhkTVBjSGZ3bEg5THRsYkQtdDVvY2NxcGY3TGx5aUp0b0ZfUjN4b3BvMnEtX2NOVklhOHFjX200WWFvSnByb2ZDSEcwWnFWVHdrcEU5YWp6Zjc3WjZ0YlFFc2lReHdtVmRJVlRaUFZ1OTFEZHloUnJhU3FESmJIUlVteXRnQ2NEd0Z0VWxvTGE4SG9qZUQ0MjRFMU01WXJpWnBlSlYtOGUzdmFTeXJVTTQ1ZjFBb3VtUkpMdUpIam04cFAtdDFLdTZDZGNUWnJVZ2QteUhPZlZuRUNzNWNJb9IB5gFBVV95cUxNQXloTjAyZDFXMmlZNnFmUFQxMDMtN0l0NWFkU3BVMy01TnROYmFoR1loMk1lVzB0bEVnYVZ5aFNXQ2tMS2FDOTRwOTc1QVdZTVNuZEZBZzQ3ZlQ5aTBMelY3NU9kV0Nya0N6U2VQZUVwdS1jWXpfMXFXRW1BYWZsQ2gzWXA2b1BLV2RPYUF0SlNSN0JGN3lyMVlxZlREX2dLUG90eDJadE1YU2Z2Tld0ZHR3ZWtZaTRHU2hEQTVncUQyVDRPUDlwcnJaaDlRbXQ1TGw5VDdubTMyT3pqdEF1Q2hFLTdhUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TMmRQb3c4bUNCbFVXRHJjRzhyTTZfdUxaM05CN1dxVjN0MDRxZUMyeVcyNnBFNGNqcExCVGRoYXZrZDFlaXI2ZGcyVm1UN2hhdDhZZFFTTjJGTU5UaWk2cA?oc=5"
         },
         {
           "category": "🎮 功能体验",
-          "title": "iDroid app claims to run iOS 27.2.1 on Android phones without root; 5 risks users should know before insta",
-          "title_cn": "iOS 27、Android、iOS手机",
+          "title": "After iOS, XChat app is coming to Android with encrypted chats: Details",
+          "title_cn": "Android、iOS、XChat即将登陆加密聊天",
           "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOakFSb20wenRwWGV0VFc2VXJYdE93SGxLWDhMNkZ6WUg4TjVXQk43UGdSNjVPelJzUjI1T0NNSE1GMTR2ZDBSTVBNbG4yYWF6eEFIUXV3S3FPWkJMQXBtUHZ3ZWRfaDNYUFQtRWVYc28tN2w1dXkxaXdKWThCQTNJU2NEekRmT1F2QkJvQ25BOEp3emR2SFYzYUdsUFlYbWRGTjQ0MVFBeUw1bWFrdUJCcFh1a2NkQmJ5Nll2cWVJQ2ZYRjNld21iRjB4ZC1FMHRVTlB0UDM5T1phbzJRVjU1dng5WkZHcGNjRXVrcnI1ZW1CRTBhRHpJaTFHMm5neFR4bzdILVFOdm1UWm9pSFHSAZMCQVVfeXFMT3dka2JOLXhYOGtaWndMdm5QMC1kVlJ3Zm1Yb3JpbEtReXZYeGpIajFUX0cwcHA0Nnl3b1BkQWRIN0xLTS1fXzQ4TTAtZkl3SGJFdmlkcHQ5STh2elNJX0hwSnF5dVpnaVBvZEpOQnh1akxJUFczTEMtVEJZemgtMjhnLVlZckluY0MxQlVWUGdwZmRQNHdZYkVjRmtHY2J0R29uRjBLd3diRHdScEtYN2RVMC00OTRsamp0QktWM2FJV1kxUGJuSmRYVUFfTWU2S2Z3ekVTWjB4YVRVVDNjWTNxb1B6a1RJUDFJcF81ZVZXaXBBN0JLQ2JjcWNULWJfbElkTUlkeFVnbEdpS2lpUkZiRVU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMVYzX1J1aVg1c2xqQmJ5MFdhaXBUWXpDdl9Vb05KYjFUaFdMLWJ6SHFEMnNMRVVpOUlQNXFPV0hNVGFMTEJPQy05T3dvUlZrYTZmQlZGWDZHaVZIdTV4ZHp0NG1hNzBQQVN0MWpkWUtoUnNNNTJrZFoxempKa1BaczJLN0s5MmdCNk9xei0xdE91OXFjbHZoX1RJcUtJSGpUMUNTc19yWTNtaVg1Mmw0bFZfQThwUUp6OXFZYXRqMXRFbC0zQ0RzSzBxQ2VWaEJQLXYzR3FVaEI2SlBH0gHiAUFVX3lxTE5wUXZTZUVDQU4wQVNqNDNfMk9KeXhVdkwyUTNMSDFPNG9ZemY1d0xRNFRJWnk0eUpfMnVodmVaVlhUZU1iY3pWMkV1TnhnSkk3OE4zVUk2YTM1aGN0Yjd3YWpNSGlIdjROQlpUNHBnSnh4a0twQnlGb2tpSEhlWktyOHM2RXlyMWJPalNWc1hnSnNoX2hLZ1RwblRQVUxUa1Z3RDlyQmRDenpTUG9aRllRaF9YU3Bpc2VTdUt3Q0I3eFNhWHFrci1FZ2IxV2czSG1LQlMxYVcxb1FXWW5tMzNVYmc?oc=5"
         },
         {
           "category": "🆕 新品发布",
-          "title": "Apple 27.3 update brings expanded Siri AI, Vertical Tabs, Adaptive Dark Mode and more",
-          "title_cn": "苹果更新",
+          "title": "Top 4 Smartphones Launching in September: iPhone 18 Pro, iPhone 18 Pro Max To Samsung Galaxy S26 FE",
+          "title_cn": "三星、iPhone、Galaxy S26即将发布智能手机",
           "source": "official",
-          "url": "https://www.fonearena.com/blog/498751/apple-27-3-update-features.html"
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbXpReS16bHE2UVh4bVpULVJSdUIyWU1rb2FIeDZ0S2NudnRCdVZkZHNLVWhvTWloNk1uR0wyUTBUeHo1Q3N6Rlk4Z3BXUUNZcW9ZeUUtT3F5eGk0V0U4Q0Z1NVpOWVJNd1hWX0ZCcVp2aHdWUW90LVd6bnBzdzBqd2Q1TGctVkNELVJGczEzOUZzQlU3VTBwMlZ3a0R3QUc4dllTTW5ESno5V0lIamxLRmpoVGpnTm1oNERfNW1rc3BrVDQ0UzhXTG13akRfWENnelIxTVFLOExmWVUtUEYwNERsVkpBR1BEamc1ZXh0bEFiTElCOW53VElkOHpyOXU10gGOAkFVX3lxTE1mMzZLSkY0UEh2STFrSkJuNl9rSUZBMURJNkRnM3B2VHFHbW1mb2RfWEVscWg3bFp6M0kxMFExZ3YwcDQ0V3F1UkY4Q3VEcUhoSkNQSVFncWRCeTE4TndqRVB6T1NrUkR5c1F0aHhVendiS2c0SkpGUWVvVUlTUzQwOWp6UzRseWNsR0lwR2tGMXlNelhkVGNTeTZmaUt4cktxVGhadkUxQlUyUHN4d3RBckZJS2VBZ0lROWpLdzJxTzVNTzVZWU9jOTlyN3p1bkRsSktjdG5TNVpTRl9oeHZYdno1YTZhWWR2QmhXQ2xhY1ptRkZaSkN6bmxqNmRZUFNZa0NiZ0RNVFI5WHBuQQ?oc=5"
+        },
+        {
+          "category": "🆕 新品发布",
+          "title": "iPhone 18 launch inching closer: From new chip to expected India price, here's everything we know so far",
+          "title_cn": "iPhone发布手机",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTmpTaEdzS1VlOFZOLVZzSjdyLWVhcjVudEtnamhDcjk0c09JSzlyTHpidzJYLU9QYk45eFp5Z2JJdnEwM05RVjRJUnBwQ0kyd3FuNnhrenlNbkJ0ay0xLVMyN0NRekxObGNvT2hfMmU2bHNpOXMtUDBSUTdBR1NCcno1RzNYLWhEUG1DaWFQUG1LLUNPUTAxbDFRZTVBbzRSaXlpVmZtUm9zRmJhZDE2TlNsYl9SUWRkdzIzMG93dVhNNERQNTVwem8yU0JUdDFkdFVOU1RtSU9lajFqY1Vfb0kydkI3OWNXRkVMd1dqOVVZbjgzY3FJV2xGVnDSAYICQVVfeXFMTndvTldqQjlwUGlJSXF5UW04dDJWcVVCZ2VGbFdERE1BVE04eFFGWUQ3MEJheG5ULVhTbWtGakJ5aExrd1l1SDFkVWE2ZFRNY0kxYUdNdlZYNklEbGJyZjZlMVdFakFlbGt2VFhORUNUaXV2Tk40SG1pMXVzeW9JVHpQWUw3Y2M5bDZPc3FwcWR1clI1Mk5zTUYxYm9fYi10QXplSDVRUC1LY3JPU3hJenYwc2xlZ01HMXc2YmIwUkhIOEZLZ3QwUjladzVVZVNuYkZsaFhTNExOY0hwWVNVcUNaUk9UNG1sSkVsUGN4eWw0WG1aM1k4dHpBUG9qRVdYX3V3?oc=5"
+        },
+        {
+          "category": "🆕 新品发布",
+          "title": "iPhone 18 launch in 3 months: India price, full specs and everything else leaked so far",
+          "title_cn": "iPhone发布手机",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNXc4WTR0TnQwa05OUndSazlyLUhZZHNOVDZpY1hmVkM2QUVrNHdNOUhwa2Q3d1pmZmNLSGJBeUp0RmRLSDF3MWRCM2hlWHR1MWI0cnNZQnBPNUg0SlR5WjVEMXZvMElvT3cyUlBsYlRMZExYUEJyY1I0azA1VHUtbjVmOXotRmlaNE1UWXlQSXQ5eTZFSkFGaW9zbDRlVUxyLUdmNlYtUmZtUmhGU3ZDSEhtYVBBU3JDZ2hULW1kNzJHWGN3VklOVVc5N3FTX1ZCek1yc3pKQXZGY3YtRW14ZlBDNS1iUVXSAewBQVVfeXFMUFJJbDI4S29BYWI2amF5aHNrdy15WHZ3WW1zUzRZZEdIa1ZJNHZzZjlIamN1V0xlT2FXdUY2RDQ5aWhLTFRKQlRMMGNSODNzZm5RNV9SLVFNSTdDeGIydGhpa0g4M0prTDlyQl9hdThfb3Q1eEt1bmNraVNvclYwdUxnVW9ZUVctOF9lRlkzbm5ZbFZxNTdmQ0tOeHV2cjkzTlZFWE82YVE5UzhvbkY0aUZuSkhsVXRQTEd3RG9tSkd5amYyTHF5UEUweFludWdoUk5IVHpDZG9JdmtxSHh2Q2lKeEZTVHh0czdoZ0k?oc=5"
+        },
+        {
+          "category": "🆕 新品发布",
+          "title": "iPhone 18 Pro and iPhone 18 Pro Max Price in India Announced: Check All Variants",
+          "title_cn": "iPhone宣布手机（印度）",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS203MGhtdFJiZjc5a2h2aEZJVzlwYUJ3R09NcUtreExzYlFjWE4xN3BDUmxpaGVXWEZIc1N0ZFJ6Q0lkN3VEcVYzbGMtd1BJODlTTjg0Q2paaHM4RzR3SE9LUnlkY1UzLXVFMnZjS0czaXczZTJXSmhQcndmUGpMSkVETnhvRjlUd2k2VjBhYnFaLUpaakxaQ3d3?oc=5"
+        },
+        {
+          "category": "🎮 功能体验",
+          "title": "Apple iPhone 18 vs 18 Pro vs 18 Pro Max: Price in India, processor, cameras, battery and more expected differences",
+          "title_cn": "苹果、iPhone手机（印度）",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRWpTZ3kzcDdQZ0ZuWEltcF84X1VLZjQ4VnVqcG9NRVN5WWpQT21NMmlsRXdWcXFlMXBselNxSmVObnhOR3Q4ekVObnVaRTg4X0l5QlZNVjRqMkV0UXZmMl93LXhIMHhOemhTQ0dfY1RLeFJ1Q2dkZ0VVMjF0bGRwb0NDQzltTUhLRnRvd3IzSmNhdGhKSnJwcE1RUXBtb2FqNUtrMEFpeVk3X1pmcVdvOFdsc3lkbkVVczJCVkdWcHMwajdfaGY4MU9rak5kQ3kwekxyZDYxNi1tUWtta1pZUGFPbEdvMDhuaWZJ0gHyAUFVX3lxTE9peUNVMktKYW5oMFFGZ3NBekRHVEVnaTNrX1B0b3UtYmphWXM3RHoxU2RLRXNmLW9ESWw1UlVlbFBkRkd0cWdBQXV0Rm5tTnE2ODRMMGdQcXVCSVY4NFVyWGFUOExvc3RXdFVFZVJPLW9pWXA0UnAtZGx1bEFhSFdkNVFoMTUtQjRaWUpJZ2U1T2FDSTJ3NzBDWm9tQ2FqaFpJZ3lHek5vXzNSVFQ5eFVoWWpiX0NfSWthNm43UnZLa3dzbXZqVTRLNmptU1BEUUVqeW5kVmJTMmNUY2ZpNkFQX1JPVDZOUEZLOUpCTVRRX0Vn?oc=5"
+        },
+        {
+          "category": "🎮 功能体验",
+          "title": "iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far",
+          "title_cn": "iPhone手机",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUGI4YUZXdWxSZENjYlYyQURjTGo5dTBYUFJld2xwaFEtdnB3V3ZNczdtWW5TeVA4VkxtYTRSa2NrejNiM0RGLTJ4ZUREdFhVVzlFaElOdEI1ejltd3JaazNzSTU1M0Nsb2ZGQVFSaHVqYXpBa1g0cXh2YnpjekQ4VjlDNmNnVXhJNjMyUWszOWRSTTI5WklhMTU2N2Q2VGZ6dmJ3OE1ydUtja3ZhdjRncDRCZW44MlBLYVZHV3FhV0tEOFNRbmJjRzgta3NUN1RZZnJiM3N1UWctUmY2NDNRd2QxbGcyT3ZnNEVvdzdrcERtemRWVkVTcktiS2hhRjAyUUdVV9IBigJBVV95cUxPT3FMTWswc0tjakdtUTdsenk5emZ4dEI0Nkg3WUtXd1MtZnhfMk1RdFJ4b0h4SVBKMlRmNlNKeTd5N0RvMmJOb25pUFk0cV9VNDZZdi10dVhMOHBzR2gxbzRxSWItLUpIVHpsdk5HakJyTWdOWjhNdTg4ZjUyRFVEMHNkWEI1eWtPMlRuRzdMYW1DQjE3S3ZRZnpqMXdERnRiTlc2SUZJVGRnU1E0MVVsVW93NExOc1E4ZGNlUFJuTjV5ZmxlOG5DbzhsakdqVDIwVGdXbjJrcE1VdGNXOHlRbUF6XzBlWjJRXzBXUjVjaXd3VjJjV2hqLXZLNmNfS2daeF9Dd3FzeEhFdw?oc=5"
+        },
+        {
+          "category": "🎮 功能体验",
+          "title": "Motorola Razr Flex 27 vs iPhone Duo vs Samsung Galaxy Z Fold 8: Price in India, cameras, processor, battery and more expected differences",
+          "title_cn": "三星、摩托罗拉、iPhone手机（印度）",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbm0xMG5UamNCYzNkLWZpRTlHVGtHMnhNZlc2OHJHVlE0MS1OeWJFeXY2bGhnU2dJYkxxNW9MY0lzTzNpc09yTVU3VTFGMFZMcExLYUc3YzAwRm9hamhqeF9heWZwMWQ2SWFNeFNuNkZWelhfOEx5R3h4cjBVZnBDRjA2ZU9panltTXVnX1RQWVJTZkpCZWRFRGF2bEM4VG9nZXVvT0syejdFQ0l4NDJpcjVNYm9mLVkzUE16blFIcy1KdE01bVpvbUVTblY3UHpDRXJ6UmEtVGtZLWhzbXJJSUQtc2l5eTFUV2JNWkZhVHpBUzlrMGZfUUtDWTdwNmpISEVQT3pIZVlHUdIBkAJBVV95cUxPM1hDQU1NeEtremdzUnBMVi1tZS1qLS12WTNQTE1CX29ROUNWVFd5YTdOWGVndU1xNjBJQUdlbXV3WGdERDZaZXpyMFdFbVVYalNxdVg0emFzNHMwZlNUT0M2UjlKUmhzbGpCY1V1S0dJcTYzUDJwcUdSYUstdUxpdFRGd09tOU9ZSG9kVXo2Um01SW1nQlpqMHV5NUwwd2Q0UDhkNVY0R1dOek1fZlR5RzJwS211LXlDOWxuYnA1aE5Kb0prMi03Mmx0MFg0TThVNUNOY0pxalNkQ2pScUtrN1h4N05iUXQ4eTc1WGNXclNObHZDZ1FteXE0cDY4UjQwM1JpVkpYaWlKNk9QdEQ0UQ?oc=5"
         }
       ],
       "top_posts": [
         {
-          "title": "Log is the \"Pro\" in iPhone 15 Pro",
-          "title_cn": "iPhone手机",
-          "url": "https://prolost.com/blog/applelog",
+          "title": "U.S. sues Apple, accusing it of maintaining an iPhone monopoly",
+          "title_cn": "苹果、iPhone手机",
+          "url": "https://www.nytimes.com/2024/03/21/technology/apple-doj-lawsuit-antitrust.html",
           "source": "hackernews",
-          "score": 1163,
-          "author": "robenkleene",
-          "published_at": "2023-10-11T03:18:12+00:00"
+          "score": 2546,
+          "author": "jcfrei",
+          "published_at": "2024-03-21T14:37:43+00:00"
         },
         {
-          "title": "iPhone X",
-          "title_cn": "iPhone手机",
-          "url": "https://www.apple.com/iPhone-x",
+          "title": "Apple restricts Pebble from being awesome with iPhones",
+          "title_cn": "苹果、iPhone手机",
+          "url": "https://ericmigi.com/blog/apple-restricts-pebble-from-being-awesome-with-iphones/",
           "source": "hackernews",
-          "score": 995,
-          "author": "interconnector",
-          "published_at": "2017-09-12T19:16:26+00:00"
+          "score": 1678,
+          "author": "griffinli",
+          "published_at": "2025-03-18T16:23:21+00:00"
         },
         {
-          "title": "My 24 year old HP Jornada can do things an iPhone still can't do",
-          "title_cn": "iPhone手机",
-          "url": "https://raymii.org/s/blog/My_24_year_old_HP_Jornada_can_do_things_your_modern_iPhone_still_cant_do.html",
+          "title": "Fix the iOS keyboard before the timer hits zero or I'm switching back to Android",
+          "title_cn": "Android、iOS修复",
+          "url": "https://ios-countdown.win/",
           "source": "hackernews",
-          "score": 981,
-          "author": "jandeboevrie",
-          "published_at": "2023-06-15T20:42:34+00:00"
+          "score": 1627,
+          "author": "ozzyphantom",
+          "published_at": "2026-02-13T14:21:01+00:00"
         },
         {
-          "title": "iPhones are hard to use",
+          "title": "New iPhone SE",
           "title_cn": "iPhone手机",
-          "url": "https://blog.fawny.org/2018/10/22/hardtouse/",
+          "url": "https://www.apple.com/newsroom/2020/04/iphone-se-a-powerful-new-smartphone-in-a-popular-design/",
           "source": "hackernews",
-          "score": 976,
-          "author": "mrzool",
-          "published_at": "2018-10-22T21:05:34+00:00"
+          "score": 1539,
+          "author": "CoachRufus87",
+          "published_at": "2020-04-15T15:03:19+00:00"
         },
         {
-          "title": "Clicks – Physical keyboard for iPhone",
+          "title": "I designed a Dieter Rams-inspired iPhone dock",
           "title_cn": "iPhone手机",
-          "url": "https://www.clicks.tech/",
+          "url": "https://arslan.io/2024/09/23/dieter-rams-inspired-iphone-dock/",
           "source": "hackernews",
-          "score": 953,
-          "author": "guyinblackshirt",
-          "published_at": "2024-01-04T20:43:20+00:00"
+          "score": 1509,
+          "author": "farslan",
+          "published_at": "2024-09-23T07:51:26+00:00"
         }
       ]
     },
@@ -345,84 +333,80 @@
       "icon": "🔮",
       "name_cn": "鸿蒙",
       "color": "#CE0E2D",
-      "total_posts": 11,
+      "total_posts": 10,
       "sentiment": {
-        "positive": 0,
+        "positive": 1,
         "negative": 0,
-        "neutral": 11
+        "neutral": 9
       },
       "sentiment_pct": {
-        "positive": 0,
+        "positive": 10,
         "negative": 0,
-        "neutral": 100
+        "neutral": 90
       },
       "top_brands": [
-        {
-          "name": "Xiaomi",
-          "count": 1
-        },
         {
           "name": "Apple",
           "count": 1
         }
       ],
-      "summary": "📊 鸿蒙生态今日共有 11 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 0% / 负面 0% / 中性 100%。\n🏷️ 热门品牌：Xiaomi、Apple。\n🆕 【新品发布】共7条 — 华为、鸿蒙发布电脑；小米、华为、丰田发布智能生态；华为、鸿蒙宣布智能手机等7条相关报道\n🎮 【功能体验】共2条 — 鸿蒙相关动态；华为、鸿蒙相关动态\n🔥 关注焦点：鸿蒙发布；华为、鸿蒙发布电脑；鸿蒙6、华为、鸿蒙相关动态",
+      "summary": "📊 鸿蒙生态今日共有 10 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 10% / 负面 0% / 中性 90%。\n🏷️ 热门品牌：Apple。\n🔄 【系统更新】共2条 — 华为、鸿蒙更新时间表；华为、鸿蒙升级\n🆕 【新品发布】共4条 — 苹果、华为、鸿蒙发布；华为、鸿蒙宣布；华为、鸿蒙宣布电脑等4条相关报道\n📊 【市场数据】共1条 — 华为、鸿蒙相关动态\n🎮 【功能体验】共2条 — 鸿蒙相关动态；华为、鸿蒙确认\n🔥 关注焦点：鸿蒙发布；华为、鸿蒙更新时间表；华为、鸿蒙相关动态",
       "highlights": [
         {
-          "category": "🆕 新品发布",
-          "title": "Huawei Releases Standalone HarmonyOS PC Assistant With Office Task Automation",
-          "title_cn": "华为、鸿蒙发布电脑",
+          "category": "🔄 系统更新",
+          "title": "Huawei HarmonyOS Next: Complete List of Supported Devices and Update Timeline",
+          "title_cn": "华为、鸿蒙更新时间表",
           "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOclJINmxpOE9QTkdEWl9od19XcVJGdlBidEpqOEFmYmRFU3ZGZi1oME5zNktqc1lXeHFPSW5CSGN3ZUF6djM0eGNKems1UjZNbGpqT1M1cUEtLXNpaE9ETTl3U21ZOUQzNnd6eGdGc2JJci11VHBfdFg1WjY0NHlwWThzdWFJMDBvQmlEbHdoSmw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3ZZcm8xTEd6TnFFREVwRWNlaEZSU2M0OXpQTmVyMDhmTkpHdGNocERKMEFiNXZUemJkUGVYWDg5Z0lYQ2xCZWVMaEwwRTJJQmZVbnlhWXczMXhVR1UwWmRHY0VYbWhHN3d5ZTdzam5FODhzVWNUa2hEY0NCTDQyX2x6UWN1TDlWSnk2cUtn?oc=5"
         },
         {
           "category": "🆕 新品发布",
-          "title": "Toyota bZ7 unveiled: Xiaomi smart ecosystem, 5.1-meters long, Huawei HarmonyOS",
-          "title_cn": "小米、华为、丰田发布智能生态",
+          "title": "[News] Huawei to Launch HarmonyOS Next Today, Confronting Apple’s iOS and Android",
+          "title_cn": "苹果、华为、鸿蒙发布",
           "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnZmdDRWZzNsTzJ4ZzdUcHFEUnlPd3ZHZjc5T3pPaVZHX0o3Rl9neS04SkNCS1lEM2ZZa0dPUU4tTTI2NWVlT2FXQ1pDVjhxZzJBWm9ON1lWZVBOQUo4V2NYcVlqZGRYRDliMTh2TFBCeHJYVkQyQXNHT0tmcjk1YUxvRHg3OFdhRGFNUXZQQ2QybXdVTWNfdjZYSDlwUU9jNVpoMmVsYzhuemhlNC1wdDlB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3R5bmpvMUdxY0tLUmM0aUE3MFc1eU9pd1B6SUZnbWppT2JwZC0tOXFqOWdsUzRzR3ZONDJaSzNYZ3g1MHpSdk5LS0lDX3ktMlFSTldZWjBWcDJlYm1zdGJsNXhjS1ZWOW4tbTBMRm1GVDFna2NwWGdzMW9ZTGJJNnJLc01BMVhyNS1iNzgyMzltazBsN2ZTdE1ld01ROWl4Y2N5NU1TVng1RjlqNGY0VUxHM3M4OU0tVk4yb2lR?oc=5"
         },
         {
-          "category": "🆕 新品发布",
-          "title": "Huawei announces HarmonyOS 2.0, coming to smartphones in 2021",
-          "title_cn": "华为、鸿蒙宣布智能手机",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2J0TENIRHAwSFU2SFA3TWYya1dfRmJxbTVKZ1dxX1NnM3JoVmU1NGl6Z0NPZlhSMWN3d3NTSkk0M291QmhSMmxpWHZ5Qmw3ZG8xS1Q0eWM4NURxNmFlU1NTYTRRYWdQazZ4ZWgyWDk3MFFrNlFfTHJfSmVoZnVFaFBhSER0eGU4Z3FJaExoLUxXUFlIb1oxcFNZeDVYU3Jx?oc=5"
-        },
-        {
-          "category": "🎮 功能体验",
-          "title": "HarmonyOS 7 adds system-level AI agents",
-          "title_cn": "鸿蒙相关动态",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiME42bF9pb1R4RGpnVW5lVEFhZDRZRGtEV284Zm55a240OExzLTJWbHI3akVmck0xcmsta2g0MVBwdUVYNTVfWjhRZURaNkRaYi10d3Z3QXpzUzU1RnhBVlNaWDhOa3NRZk16R1ln?oc=5"
-        },
-        {
-          "category": "🎮 功能体验",
-          "title": "Huawei Holds Collective Achievement Award Ceremony as HarmonyOS Devices Top 103 Million",
+          "category": "📊 市场数据",
+          "title": "HarmonyOS tops 103 million devices as Huawei eyes growth",
           "title_cn": "华为、鸿蒙相关动态",
           "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT002MVRnUzB4eDE4S0ZMRjBwZk1NOFlyeVE4UlBnYW14UnRIVDRGandreWdCVFhDVXBERUxmOWdaQmZpS0ZPaGxZaHZtOFhnenBrSjJPM19KdDFvXy1JT2s5N0dtbURsS2dRVXN2b2NfZ09ISEVIRTYyUzFDV1dxUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2dsQ29tYWd6T0FyRHBYMmlWa1djUzR0NDBNdm1Rc1NwRUxGc2dOTzkxY2plQlF1elBsYWRkTko0R3p0OW9rMDIyTmpzc3ZvVVB2S1R4LTM5VEo4Z0NKRFd2dndpTGpMa25fMzVkUkdjeWczSkFhNmNnaDRDUTN2Q1NXclM1T3JuYk5sNHNQVHpZYkkxcGVFdFpkQ1FHdTVrdE80S0NscTBxMDh1T2Z4eFpEZ0VEZ2RwLTRHbkxn?oc=5"
         },
         {
           "category": "🆕 新品发布",
-          "title": "The HarmonyOS-powered Huawei Nova 9 gets an official launch teaser",
-          "title_cn": "华为、鸿蒙发布",
+          "title": "Huawei announces HarmonyOS 7 with smooth performance and Agentic AI upgrades",
+          "title_cn": "华为、鸿蒙宣布",
           "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnpyeUR3NVlPX3Awd0Qya0RYaVl0SVBZR0Vid3dlaWVuS2RzVW9QLVVTUFFGb0FiTlVmd2dNQ2VQRmhxU2paVkpnalJZeDNwQS1FZDAwTXRhdC1OTElDbW5uVWFPallHUWRnYnp0RDNIME1lc05HUkJtQ1hkU1FhVnNtTTR4cmtrUW0yQmtPTXFSQWc2TFFaSmVLQ2U1TEVna0Itb2dVaEItT1dOeURZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NYkZpY0MxRm5JZGs5UGwya2h1aUNmLWRMYUlJd0NMeDBqb253SjJRazA1YVFCUEJqdmplWmFCSjY3RTY1bUc0Ny01cVpTRUxoaXFyREgwQ0owaUFTUVHSAWNBVV95cUxPNkNITUx6MEo2V2ZPYkR4RVMxVF81UGljc25oUDk5Y0ZTbXM3WFlaOHcxU3ZuTmpicUdWd1ZZMk9aYXF0VTVrdktzOW1aVzFWUXJVX3VmMzlWVjEtYlp3RTBHc2c?oc=5"
+        },
+        {
+          "category": "🎮 功能体验",
+          "title": "HarmonyOS 7 Is Official — Liquid Glass UI, Agentic AI, and 15% Performance Gain",
+          "title_cn": "鸿蒙相关动态",
+          "source": "official",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGlEbFUtcm9FUFRDUTktR0Z1c2ZvRGxOczQya3lIV3lYMVR0STd0VnFNMFZKZDdLenNwbGxSNVFibjJ3b2dISE1IVjRHd04tWEoxWjJ3Znd6cE5wYlNhc0xTc0VQcFN2NUFGSURpUGthdURlV0drZmdJTDRndUlzeElGRTFOQ3BPcE1CUVpUUHhDdkxtRDB3UTJQZHc0NGxmOTZubnZtei0xZw?oc=5"
+        },
+        {
+          "category": "🔄 系统更新",
+          "title": "Huawei’s HDC 2026 Confirms HarmonyOS 7: Tickets from $13, AI and Ecosystem Upgrades Coming June 12–14",
+          "title_cn": "华为、鸿蒙升级",
+          "source": "official",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWJhSHZscW9hS3IteTVCYTdUOXl1c1RYMnFrdGMzVlR2clRWSlJoRjVsbWhsWlVYVVYydFNxaHFMNFpJcDdnLWJXbXpHZ210bmt4eVNlbVlwYkVQYlVFN2w4UFNqaGlDNFduM3JUblNUMVluSGpLU0E0eVEtckRkNE1EZVVSMXg2NkhBeUl2TQ?oc=5"
+        },
+        {
+          "category": "🎮 功能体验",
+          "title": "Huawei HDC 2026 Set for June 12–14: HarmonyOS 7 Officially Confirmed",
+          "title_cn": "华为、鸿蒙确认",
+          "source": "official",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sZnI2dElHdUpmREd6d3dwdjdyaFRfODJqSHRqZ2c3cnBhVVhXdGhaUDNXWW01SEZid0RCRGlyNnJJeGVnYnB3VmFLbFhRY0hxUUR4UW9kT2lrLWdL?oc=5"
         },
         {
           "category": "🆕 新品发布",
-          "title": "Huawei Officially Launches Self-Developed Operating System HarmonyOS To Challenge Google and Apple’s Dominance",
-          "title_cn": "谷歌、苹果、华为发布",
+          "title": "Huawei's has officially announced support for nearly 600 HarmonyOS PC adapted applications for MatePad Pro tablets, covering QQ, WeChat, WPS, and more | Living In Harmony on Patreon",
+          "title_cn": "华为、鸿蒙宣布电脑",
           "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ1J6VzB1R2huaFpYTTJMeEVldHVSWG0tVDR1UDZYXzY3Z0k0QXJhRzhvWHBtM3pNN29iS2NOODBQUWh3VzhjTmJoalc3a2hyVDlDUVZRZlZEdTJTWnU2WF9sdzVPYkZOR1BVcXAxYWVXSHdicWlNZjl6ZzcteFBxak5GMDB2dDdzQmRTZ0RzbllxdmVISDhyc0R0VDFkSVlNOTZUVVpNazluQ24zbTE2TnVtb3FXR2Q4djlweEdmYkd6eV9vSWQtYXNqbXBrdERTamtZbVBVLWNobngz0gHsAUFVX3lxTE5vV2tUZmdyUGdBM2dMWjh3bnhVTHcxNWtaVkpzakF3U3FuN2t6YU5PcWRfcTdjWlM4VjFJMWJpa25QS1ByTkthY0RBejRwZ3R2RzlaMzBYU1IyVDcxWkxzalFlTEVZMG9RLVBnYzdBd3Z6aGx6UFBJNm1KUHhOUVhkWC1MSXJEZGw5czNYMldSR2poN0htRW5yUDJBX0dsX1pzaDdHT3dud3N1Z0FQdmRkaGNFVEtpWmxoeHoxNnFPVkdYQklDTkk3ellFZl9yVGJuSFFIMWNQbEVTMkNsLTNBWjVXLWI5YjQ4X21s?oc=5"
-        },
-        {
-          "category": "🆕 新品发布",
-          "title": "HarmonyOS 4.0 will be officially announced on August 4, beta testing already underway",
-          "title_cn": "鸿蒙宣布测试版",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVExBbklialQ0cDFrcUc2OWdoYmdhQWpubmVlTFI1Z1JwSXlPWVF1cFh4cllSWnR5XzBHWjZfWDZGbTE2TnQ2dHdyaGJTQnFOdWhIb3Bwbm9WaU9NWV9lYmpwRVVwbVNUeFpWb2x0Wm9QaDNTZWpPcXFvQWlPRzFrTnNOend4dU1EalFxdnJxekFhODRGeUU5UEQwcnBYdFBYMTlKNDRCSTZRQ1RNQm5zeFI3eEFQckhZc3QyRzRhUk8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93RTZ1bzBhY3RnT0Q5VjFhdWpjSmNwZExaR0EwQ2JqVElTa2pDSHhoQ3FmaER6alFETFJJ?oc=5"
         },
         {
           "category": "🆕 新品发布",
@@ -443,43 +427,43 @@
           "published_at": "2024-10-22T15:16:41+00:00"
         },
         {
-          "title": "Huawei Releases Standalone HarmonyOS PC Assistant With Office Task Automation",
-          "title_cn": "华为、鸿蒙发布电脑",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOclJINmxpOE9QTkdEWl9od19XcVJGdlBidEpqOEFmYmRFU3ZGZi1oME5zNktqc1lXeHFPSW5CSGN3ZUF6djM0eGNKems1UjZNbGpqT1M1cUEtLXNpaE9ETTl3U21ZOUQzNnd6eGdGc2JJci11VHBfdFg1WjY0NHlwWThzdWFJMDBvQmlEbHdoSmw?oc=5",
+          "title": "Huawei HarmonyOS Next: Complete List of Supported Devices and Update Timeline",
+          "title_cn": "华为、鸿蒙更新时间表",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3ZZcm8xTEd6TnFFREVwRWNlaEZSU2M0OXpQTmVyMDhmTkpHdGNocERKMEFiNXZUemJkUGVYWDg5Z0lYQ2xCZWVMaEwwRTJJQmZVbnlhWXczMXhVR1UwWmRHY0VYbWhHN3d5ZTdzam5FODhzVWNUa2hEY0NCTDQyX2x6UWN1TDlWSnk2cUtn?oc=5",
           "source": "official",
           "score": 0,
-          "author": "Pandaily",
-          "published_at": "2026-11-06T08:00:00"
+          "author": "Gizmochina",
+          "published_at": "2024-10-23T07:00:00"
         },
         {
-          "title": "These Huawei devices are getting HarmonyOS 6",
-          "title_cn": "鸿蒙6、华为、鸿蒙相关动态",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPME9lUDRId2JkRmFabkhReTlnaDQzc2c4eUJqWmlrMnJHS0hIYTdlLWUwX1lLRFVfemFQZThnQ2tPSFRNMldDRDFkc2RuRnpXSHQtdDE5Z0tNemwzN0lOSWVBeTA5WDNJU1dvaXgxZ3F6d2J0RVlIdXVEejJzNFhORE12RzJYeXNFRmNoSHBmYm05cTg?oc=5",
+          "title": "Huawei’s new operating system is called HarmonyOS",
+          "title_cn": "华为、鸿蒙相关动态",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT1JZQjMtRnFoWEpDRFhHT0tzT2t0ZUdkbUlwekdBNzRpU25qczNaNTNzbWNEZE5HNU9pT1JhSzI2QXhxOTJxdG5DNjdnUmFveGVBTjNQNnlOVjBMR2VWWWdldTVrUm5IeFpBRlV4Sy1fRTQtMnZ5TWVuZTdQc0dnTXFOYXB0bkNubGphWW1wRkctQ21HN1dZZTlFTjE3UXVtN3ZpVnJHYzVnc2lEUnlUVDJhaG00Zkg4WHFyR1RadFhGMDlp?oc=5",
           "source": "official",
           "score": 0,
-          "author": "Notebookcheck",
-          "published_at": "2025-10-25T07:00:00"
+          "author": "The Verge",
+          "published_at": "2019-08-09T07:00:00"
         },
         {
-          "title": "Toyota bZ7 unveiled: Xiaomi smart ecosystem, 5.1-meters long, Huawei HarmonyOS",
-          "title_cn": "小米、华为、丰田发布智能生态",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnZmdDRWZzNsTzJ4ZzdUcHFEUnlPd3ZHZjc5T3pPaVZHX0o3Rl9neS04SkNCS1lEM2ZZa0dPUU4tTTI2NWVlT2FXQ1pDVjhxZzJBWm9ON1lWZVBOQUo4V2NYcVlqZGRYRDliMTh2TFBCeHJYVkQyQXNHT0tmcjk1YUxvRHg3OFdhRGFNUXZQQ2QybXdVTWNfdjZYSDlwUU9jNVpoMmVsYzhuemhlNC1wdDlB?oc=5",
+          "title": "[News] Huawei to Launch HarmonyOS Next Today, Confronting Apple’s iOS and Android",
+          "title_cn": "苹果、华为、鸿蒙发布",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3R5bmpvMUdxY0tLUmM0aUE3MFc1eU9pd1B6SUZnbWppT2JwZC0tOXFqOWdsUzRzR3ZONDJaSzNYZ3g1MHpSdk5LS0lDX3ktMlFSTldZWjBWcDJlYm1zdGJsNXhjS1ZWOW4tbTBMRm1GVDFna2NwWGdzMW9ZTGJJNnJLc01BMVhyNS1iNzgyMzltazBsN2ZTdE1ld01ROWl4Y2N5NU1TVng1RjlqNGY0VUxHM3M4OU0tVk4yb2lR?oc=5",
           "source": "official",
           "score": 0,
-          "author": "CarNewsChina.com",
-          "published_at": "2025-09-12T07:00:00"
+          "author": "TrendForce",
+          "published_at": "2024-10-08T07:00:00"
         },
         {
-          "title": "Huawei announces HarmonyOS 2.0, coming to smartphones in 2021",
-          "title_cn": "华为、鸿蒙宣布智能手机",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2J0TENIRHAwSFU2SFA3TWYya1dfRmJxbTVKZ1dxX1NnM3JoVmU1NGl6Z0NPZlhSMWN3d3NTSkk0M291QmhSMmxpWHZ5Qmw3ZG8xS1Q0eWM4NURxNmFlU1NTYTRRYWdQazZ4ZWgyWDk3MFFrNlFfTHJfSmVoZnVFaFBhSER0eGU4Z3FJaExoLUxXUFlIb1oxcFNZeDVYU3Jx?oc=5",
+          "title": "HarmonyOS tops 103 million devices as Huawei eyes growth",
+          "title_cn": "华为、鸿蒙相关动态",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2dsQ29tYWd6T0FyRHBYMmlWa1djUzR0NDBNdm1Rc1NwRUxGc2dOTzkxY2plQlF1elBsYWRkTko0R3p0OW9rMDIyTmpzc3ZvVVB2S1R4LTM5VEo4Z0NKRFd2dndpTGpMa25fMzVkUkdjeWczSkFhNmNnaDRDUTN2Q1NXclM1T3JuYk5sNHNQVHpZYkkxcGVFdFpkQ1FHdTVrdE80S0NscTBxMDh1T2Z4eFpEZ0VEZ2RwLTRHbkxn?oc=5",
           "source": "official",
           "score": 0,
-          "author": "GSMArena.com",
-          "published_at": "2020-09-10T07:00:00"
+          "author": "KarloBag.eu",
+          "published_at": "2026-12-02T08:00:00"
         }
       ]
     }
   ],
-  "last_updated": "2026-12-16T02:35:05.779879"
+  "last_updated": "2026-12-16T17:31:16.007371"
 }
