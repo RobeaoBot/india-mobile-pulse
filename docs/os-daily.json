@@ -1,128 +1,128 @@
 {
-  "date": "2026-12-21",
-  "title": "📱 印度手机操作系统日报 — 2026年12月21日",
+  "date": "2026-12-22",
+  "title": "📱 印度手机操作系统日报 — 2026年12月22日",
   "reports": [
     {
       "os_name": "Android",
       "icon": "🤖",
       "name_cn": "安卓",
       "color": "#3DDC84",
-      "total_posts": 136,
+      "total_posts": 138,
       "sentiment": {
-        "positive": 17,
-        "negative": 5,
-        "neutral": 114
+        "positive": 18,
+        "negative": 8,
+        "neutral": 112
       },
       "sentiment_pct": {
-        "positive": 12,
-        "negative": 4,
-        "neutral": 84
+        "positive": 13,
+        "negative": 6,
+        "neutral": 81
       },
       "top_brands": [
         {
           "name": "Google",
-          "count": 34
+          "count": 37
         },
         {
           "name": "Apple",
-          "count": 26
+          "count": 20
         },
         {
           "name": "Samsung",
-          "count": 9
+          "count": 13
         },
         {
-          "name": "Motorola",
-          "count": 7
-        },
-        {
-          "name": "Xiaomi",
-          "count": 5
-        },
-        {
-          "name": "Nothing",
-          "count": 2
+          "name": "iQOO",
+          "count": 3
         },
         {
           "name": "Oppo",
-          "count": 2
+          "count": 3
         },
         {
-          "name": "OnePlus",
-          "count": 1
+          "name": "Nokia",
+          "count": 3
+        },
+        {
+          "name": "Motorola",
+          "count": 3
+        },
+        {
+          "name": "Vivo",
+          "count": 2
         }
       ],
-      "summary": "📊 安卓生态今日共有 136 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 12% / 负面 4% / 中性 84%。\n🏷️ 热门品牌：Google、Apple、Samsung、Motorola、Xiaomi。\n🎮 【功能体验】共28条 — Inside ₹300Cr BIG BOSS !；The Indian Secret Behind GTA 6 !；Don’t Buy TV Before Watching this Video !等28条相关报道\n📊 【市场数据】共5条 — 智能手机；Android相关动态；谷歌、Pixel手机等5条相关报道\n🔄 【系统更新】共18条 — Android 17、Nothing、Nothing OS更新手机；Nothing、Nothing OS推送；小米更新手机等18条相关报道\n🆕 【新品发布】共22条 — Android、iOS、BGMI宣布功能；小米公布手机；谷歌、Android手机等22条相关报道\n🔐 【安全隐私】共1条 — Pixel相关动态\n🐛 【问题反馈】共3条 — Pixel修复；谷歌、Pixel手机；Android、iOS修复\n🔥 关注焦点：谷歌、Android相关动态；Android相关动态；Android相关动态",
+      "summary": "📊 安卓生态今日共有 138 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 13% / 负面 6% / 中性 81%。\n🏷️ 热门品牌：Google、Apple、Samsung、iQOO、Oppo。\n🎮 【功能体验】共31条 — I Tried North Korea's Software !；₹500 vs ₹16Cr Helicopter !；功能等31条相关报道\n🆕 【新品发布】共25条 — 手机；vivo发布（印度）；Nothing发布手机等25条相关报道\n🔄 【系统更新】共18条 — OPPO、ColorOS更新手机；一加、ColorOS更新稳定版（印度）；谷歌相关动态（印度）等18条相关报道\n🐛 【问题反馈】共4条 — 谷歌相关动态；Android、iOS修复；谷歌、Pixel手机等4条相关报道\n📊 【市场数据】共5条 — 三星相关动态；三星屏幕；Android相关动态等5条相关报道\n🔥 关注焦点：谷歌、Android相关动态；Android相关动态；Android相关动态",
       "highlights": [
         {
           "category": "🎮 功能体验",
-          "title": "Inside ₹300Cr BIG BOSS !",
-          "title_cn": "Inside ₹300Cr BIG BOSS !",
+          "title": "I Tried North Korea's Software !",
+          "title_cn": "I Tried North Korea's Software !",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=9ATl4SSFrmQ"
+          "url": "https://www.youtube.com/watch?v=sbjTmG6hsnw"
         },
         {
           "category": "🎮 功能体验",
-          "title": "The Indian Secret Behind GTA 6 !",
-          "title_cn": "The Indian Secret Behind GTA 6 !",
+          "title": "₹500 vs ₹16Cr Helicopter !",
+          "title_cn": "₹500 vs ₹16Cr Helicopter !",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=YSnt5yGm3fA"
+          "url": "https://www.youtube.com/watch?v=BpRQhFoaLas"
         },
         {
           "category": "🎮 功能体验",
-          "title": "Don’t Buy TV Before Watching this Video !",
-          "title_cn": "Don’t Buy TV Before Watching this Video !",
+          "title": "GTA 6 Gameplay - 50 NEW Features!",
+          "title_cn": "功能",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=DOgcVobKyx0"
+          "url": "https://www.youtube.com/watch?v=tuHnkvdytCY"
         },
         {
           "category": "🎮 功能体验",
-          "title": "10 Phone Tricks to Improve Your Health !",
-          "title_cn": "手机",
+          "title": "Stop Paying for These 10 Software!",
+          "title_cn": "Stop Paying for These 10 Software!",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=OhVPG46kT1k"
+          "url": "https://www.youtube.com/watch?v=UkLl4K_pmTU"
         },
         {
           "category": "🎮 功能体验",
-          "title": "150 Secret Details of GTA 6 !",
-          "title_cn": "150 Secret Details of GTA 6 !",
+          "title": "Best Recharge Plans to Buy in 2027 !",
+          "title_cn": "Best Recharge Plans to Buy in 2027 !",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=dUrEWsKj_Ow"
+          "url": "https://www.youtube.com/watch?v=ZnXRz78d5-w"
         },
         {
           "category": "🎮 功能体验",
-          "title": "7 Aadhar Card Secrets Nobody Knows !",
-          "title_cn": "7 Aadhar Card Secrets Nobody Knows !",
+          "title": "Inside ₹3,700Cr Avengers Doomsday Movie !",
+          "title_cn": "Inside ₹3,700Cr Avengers Doomsday Movie !",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=N-z-o5iRcXI"
+          "url": "https://www.youtube.com/watch?v=EogNhNaRllw"
         },
         {
           "category": "🎮 功能体验",
-          "title": "Reacting to ANARC 2 Smartwatch Reviews !",
-          "title_cn": "Reacting to ANARC 2 Smartwatch Reviews !",
+          "title": "You're Not Ready for What AI Can Do !",
+          "title_cn": "You're Not Ready for What AI Can Do !",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=sRsxQKDW8YQ"
+          "url": "https://www.youtube.com/watch?v=dSnagl69ktM"
         },
         {
           "category": "🎮 功能体验",
-          "title": "240Hz OLED | 10,000mAh | 8 Elite Gen 5 - Even has LINUX ....BEST Mini Tablet?",
+          "title": "240Hz OLED Mini Tablet w/ 10,000 mAh, Flagship SOC & Insane Multi Tasking!",
           "title_cn": "平板",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=ILfvzTXPlNQ"
+          "url": "https://www.youtube.com/shorts/Tg9zOj5wIGQ"
+        },
+        {
+          "category": "🆕 新品发布",
+          "title": "iQOO 16s Multitasking: Mac Features on a Phone?",
+          "title_cn": "手机",
+          "source": "youtube",
+          "url": "https://www.youtube.com/shorts/Yf6av-NwAK4"
         },
         {
           "category": "🎮 功能体验",
-          "title": "Motorola Signature 27  - A True Android Flagship?",
-          "title_cn": "摩托罗拉、Android相关动态",
+          "title": "Pixel 11 Pro Fold Review - It's almost 90% there",
+          "title_cn": "Pixel相关动态",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=1TGIfC5vapU"
-        },
-        {
-          "category": "📊 市场数据",
-          "title": "Don't Buy The Wrong Smartphone!🔥🔥🔥",
-          "title_cn": "智能手机",
-          "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=-UbXImxPoKw"
+          "url": "https://www.youtube.com/watch?v=qJSFkQWKfOI"
         }
       ],
       "top_posts": [
@@ -178,118 +178,110 @@
       "icon": "🍎",
       "name_cn": "苹果 iOS",
       "color": "#007AFF",
-      "total_posts": 61,
+      "total_posts": 63,
       "sentiment": {
-        "positive": 9,
-        "negative": 3,
-        "neutral": 49
+        "positive": 10,
+        "negative": 1,
+        "neutral": 52
       },
       "sentiment_pct": {
-        "positive": 15,
-        "negative": 5,
-        "neutral": 80
+        "positive": 16,
+        "negative": 2,
+        "neutral": 83
       },
       "top_brands": [
         {
           "name": "Apple",
-          "count": 58
+          "count": 61
         },
         {
           "name": "Samsung",
-          "count": 5
+          "count": 4
         },
         {
           "name": "Motorola",
-          "count": 3
+          "count": 2
         },
         {
           "name": "Xiaomi",
           "count": 2
         },
         {
-          "name": "Infinix",
-          "count": 2
-        },
-        {
-          "name": "iQOO",
-          "count": 1
-        },
-        {
-          "name": "Vivo",
+          "name": "Realme",
           "count": 1
         }
       ],
-      "summary": "📊 苹果 iOS生态今日共有 61 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 15% / 负面 5% / 中性 80%。\n🏷️ 热门品牌：Apple、Samsung、Motorola、Xiaomi、Infinix。\n🆕 【新品发布】共15条 — 三星、小米、iPhone发布手机；传音、iPhone、Galaxy S26发布智能手机（印度）；Android、iOS、BGMI宣布功能等15条相关报道\n📊 【市场数据】共3条 — iPhone手机；苹果、iPhone手机；iPhone手机\n🔄 【系统更新】共7条 — 三星、iPhone、Galaxy S26更新智能手机；iPhone更新手机；谷歌、Android、iOS更新等7条相关报道\n🎮 【功能体验】共9条 — iPhone手机；苹果、iPhone手机（印度）；iPhone手机等9条相关报道\n🐛 【问题反馈】共3条 — 荣耀、iPhone手机；iOS手机；Android、iOS修复\n🔥 关注焦点：苹果、iPhone手机；苹果、iPhone手机；Android、iOS修复",
+      "summary": "📊 苹果 iOS生态今日共有 63 条相关讨论，以中性讨论为主。\n📈 情感分布：正面 16% / 负面 2% / 中性 82%。\n🏷️ 热门品牌：Apple、Samsung、Motorola、Xiaomi、Realme。\n🔄 【系统更新】共4条 — iPhone手机；iPhone手机；iOS 27、iOS相关动态等4条相关报道\n🆕 【新品发布】共18条 — 三星、iPhone、Galaxy S26即将发布智能手机；谷歌、Android、iPhone发布手机；iPhone发布手机等18条相关报道\n🎮 【功能体验】共9条 — 苹果、iPhone 17 Pro、iPhone手机；苹果、iPhone手机（印度）；iPhone手机等9条相关报道\n📊 【市场数据】共1条 — iPhone手机\n🐛 【问题反馈】共1条 — Android、iOS修复\n🔥 关注焦点：苹果、iPhone手机；苹果、iPhone手机；Android、iOS修复",
       "highlights": [
         {
-          "category": "🆕 新品发布",
-          "title": "Xiaomi 18T India Launch?, iPhone 20 Pro Crazy 😲, Samsung Z Flex, Free AI For All?,Meta Down-#TTN1807",
-          "title_cn": "三星、小米、iPhone发布手机",
-          "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=kHZ2COol8M8"
-        },
-        {
-          "category": "📊 市场数据",
-          "title": "iPhone Duo Gold Edition? | What's In My bag? | Best Laptop in 90K? | STM #521 | Technical Guruji🔥🔥🔥",
+          "category": "🔄 系统更新",
+          "title": "moto Razr Flex? | iPhone 21 Pro Max | S27 Ultra? | GTA 6 | Episode 230 | Technical Guruji🔥🔥🔥",
           "title_cn": "iPhone手机",
           "source": "youtube",
-          "url": "https://www.youtube.com/watch?v=2xiIxizO-k0"
+          "url": "https://www.youtube.com/watch?v=3CQLQsQ82DI"
         },
         {
           "category": "🆕 新品发布",
-          "title": "Upcoming Smartphone Launches In India (September 2026): iPhone 18 Pro, iPhone Ultra, Infinix Hot 70 Pro 5G+, Galaxy S26 FE & Others",
-          "title_cn": "传音、iPhone、Galaxy S26发布智能手机（印度）",
+          "title": "Top 4 Smartphones Launching in September: iPhone 18 Pro, iPhone 18 Pro Max To Samsung Galaxy S26 FE",
+          "title_cn": "三星、iPhone、Galaxy S26即将发布智能手机",
           "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOTdYTVdndm9JcFVJWUxxWDdJYkRPWW5CSDkzUnVfUHlrWGVMWjR5UjlaZ19NbGtianJ1ZmJnVzktV1V5bDFpUjh5UlE4LVZGTzV4azl6a0pMdTFIa2dVd1BibFp1Nndhc0VTWF92TjRiWFY2YlIzdllOUlVDVDlaNVJqYVRjc1BwLVVSUVFSX1V2d3NvSUxWMFM3RkFFXzJJOUJyc0pNdk9qcHdodC1sTTVQQlAxQXBvaE5KbTBORGVXUk5UT0Z5LVAyWjQ5cDIyTk9tN0hqYnVxaHpmMm5veDQ1SXJGNUZRdmZN?oc=5"
-        },
-        {
-          "category": "🔄 系统更新",
-          "title": "Best Smartphones With 5 or More Years of Software Updates: Samsung Galaxy S26 Ultra, iPhone 18 Pro and Mo...",
-          "title_cn": "三星、iPhone、Galaxy S26更新智能手机",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQllCZzRfNWt2YVZoVHczOTlwMF9xd1pFM19CTXFrUlpjeVZXMERhcFl1LVpIcGcxQS1PZFladm5IZEJ2MDFhSzZZakNXOC12ZjVYazBZcWlmV01veVBsYjBOZnN0ZWJZOXlpU0VseWlIYnNOQkJMNTZBUjZKamZ6LXFCelh1Wm85Xy10REVSeHJMcTE1WkdtTFI2WnE0U0J4SnFuYnN0aFJHNkhXQXZ2cElaYVA5OHBhaWZpV1EyWE55SjZCYTJ0eXI5anVaa0lCTWhGVXB4bWdBdURyWXdKcng2ME4zNnBtN0ZYNWxDNE5OQU1WVHkwSHh0MHMyMUHSAYQCQVVfeXFMT2JVYlpCQzVxTmhldjlxOHN6Mm9uTFREZFA0RmozZTV3RDYzb0ZzVXdsanJUWWxCSkk3RVNzRGRYdEhpLWhQZ1FmY1pETDNRMjJ2NmJBWnFqNS12TFRWZExyMGFzN3V4bXAzSWp0R1BRblplOG9LdG1PRmZWZDdlazVtcWlCTi1MUFgtMW8xRUs0TUVZb2lfVG1CZ2lHVlAyVDEzT3pDWjl5M21hcFhfMlg2UFIzZTVyaE41T2pVMWgxSE1LcTJvRnU1X1QzY2VQcjdLVnVRQ0RtOWNBUXFNaUlvYVRiUVN0MW56ZWtzQjEwQktqeFBGQjI3S2ZBMnFhVERqeFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbXpReS16bHE2UVh4bVpULVJSdUIyWU1rb2FIeDZ0S2NudnRCdVZkZHNLVWhvTWloNk1uR0wyUTBUeHo1Q3N6Rlk4Z3BXUUNZcW9ZeUUtT3F5eGk0V0U4Q0Z1NVpOWVJNd1hWX0ZCcVp2aHdWUW90LVd6bnBzdzBqd2Q1TGctVkNELVJGczEzOUZzQlU3VTBwMlZ3a0R3QUc4dllTTW5ESno5V0lIamxLRmpoVGpnTm1oNERfNW1rc3BrVDQ0UzhXTG13akRfWENnelIxTVFLOExmWVUtUEYwNERsVkpBR1BEamc1ZXh0bEFiTElCOW53VElkOHpyOXU10gGOAkFVX3lxTE1mMzZLSkY0UEh2STFrSkJuNl9rSUZBMURJNkRnM3B2VHFHbW1mb2RfWEVscWg3bFp6M0kxMFExZ3YwcDQ0V3F1UkY4Q3VEcUhoSkNQSVFncWRCeTE4TndqRVB6T1NrUkR5c1F0aHhVendiS2c0SkpGUWVvVUlTUzQwOWp6UzRseWNsR0lwR2tGMXlNelhkVGNTeTZmaUt4cktxVGhadkUxQlUyUHN4d3RBckZJS2VBZ0lROWpLdzJxTzVNTzVZWU9jOTlyN3p1bkRsSktjdG5TNVpTRl9oeHZYdno1YTZhWWR2QmhXQ2xhY1ptRkZaSkN6bmxqNmRZUFNZa0NiZ0RNVFI5WHBuQQ?oc=5"
         },
         {
           "category": "🆕 新品发布",
-          "title": "KRAFTON announces BGMI Air for Android and iOS: Launch date, download size and features",
-          "title_cn": "Android、iOS、BGMI宣布功能",
+          "title": "Google releases Antigravity app on Android and iPhone",
+          "title_cn": "谷歌、Android、iPhone发布手机",
           "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDhkTVBjSGZ3bEg5THRsYkQtdDVvY2NxcGY3TGx5aUp0b0ZfUjN4b3BvMnEtX2NOVklhOHFjX200WWFvSnByb2ZDSEcwWnFWVHdrcEU5YWp6Zjc3WjZ0YlFFc2lReHdtVmRJVlRaUFZ1OTFEZHloUnJhU3FESmJIUlVteXRnQ2NEd0Z0VWxvTGE4SG9qZUQ0MjRFMU01WXJpWnBlSlYtOGUzdmFTeXJVTTQ1ZjFBb3VtUkpMdUpIam04cFAtdDFLdTZDZGNUWnJVZ2QteUhPZlZuRUNzNWNJb9IB5gFBVV95cUxNQXloTjAyZDFXMmlZNnFmUFQxMDMtN0l0NWFkU3BVMy01TnROYmFoR1loMk1lVzB0bEVnYVZ5aFNXQ2tMS2FDOTRwOTc1QVdZTVNuZEZBZzQ3ZlQ5aTBMelY3NU9kV0Nya0N6U2VQZUVwdS1jWXpfMXFXRW1BYWZsQ2gzWXA2b1BLV2RPYUF0SlNSN0JGN3lyMVlxZlREX2dLUG90eDJadE1YU2Z2Tld0ZHR3ZWtZaTRHU2hEQTVncUQyVDRPUDlwcnJaaDlRbXQ1TGw5VDdubTMyT3pqdEF1Q2hFLTdhUQ?oc=5"
+          "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
         },
         {
-          "category": "🔄 系统更新",
-          "title": "WhatsApp Officially Ends Support For iPhone 6, iPhone 6 Plus, And Older Devices, Head Warns Users To Update Immediately",
-          "title_cn": "iPhone更新手机",
-          "source": "official",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOXhPZHVNZXh0OExYZUZBOVNyN19lRjhia0FQLURuMUY2Tl92dmlxRm8xalM5SkNlZWpKRU9PWnJjRGcyM1pjcl9hLUtyb0VKY1d6OVpJYkhpcmtvUTR6VF9feHVHSGpYQnhYUzNtem52NXNqa2owZlA0ZThnM1FDQTRpSkZsTEx3eHhqVFMyemJoR09oSTJXSldsRzdkM3MtVjVJd21SbFhJZ0tqaUdrSUh6WWtYclpHaWp3Nk5BOElRTmM0NWMyOWVsV2xJUdIB0wFBVV95cUxOdnVaMEFLZjJkeENxd2pET2dvWklXbTdUUV9xOXl6Q0sybHhuQURzcU9sd1dZdXBsYzV4VXY1djA4SzI1ZmFfNEZwLWpfTlN0a202bnNXTlJUeWxZZEZzd3R2cDNPRzFOc0hoaUczQ0tuelVnNXVtN0tON1BTQ3JaN3RJN3JnSFRzbDJVMVN4bnh1anc0R21LRVpsRXdsLS1hWGJBVEU2X0RpcWpHc0J2bEVMUHdQRXVwZ21LZ3Y1MTdVQ3liM0JhemhDS1paVUgyenhj?oc=5"
+          "category": "🆕 新品发布",
+          "title": "iPhone 18 launch is just months away and the leaked India price might shock you",
+          "title_cn": "iPhone发布手机",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONUpxVXdJNXRycnlla1pDTDNMdFUzeFFOZ3VIRGVHX1ptcHRJT0wtUFh1OTZBWTBqX1gzZXVCeDl6VXJBeWxlQWNyaGdjQ2VZWk95ZTkwWXNjT0lKY0dQYzdWNXZTSmFQd21takx6cFdtSVRqcnIxbm8tSkUtTXNvcngyaUFzNzhKSWlCeHFtZ01odVNDUEJVb0pwYnhELWs1aFdpbllxUW5nakh0M1czR0ZBNGRFaGVtd2tUMjA2b3F6VTJMYl9hYVZzQUNXYlBqeTYwVk9jSnIyRHZjT1Vn0gHkAUFVX3lxTE5QQ0xMTGRuQm5jX1Q5LVlYVkN6aTVYWVFiSy12OUZvc3NvQ0xId0tkamNYZ1psekpaMzlOYmE5OGtXdGphNFhnQTdzRkVRZG5kWE1pZkRqVy1fTFBJdll6MXdTbHpyeW44Rkx2Q2pSSDYyUlFtUGlRc1B2SWJubjB6Q1g0bFNGdVhCQ21TMXBRXzF2NUJRX3V6cXJWZWdkTDNfZWlaU2NWUFpZa1hYNmtCV29LMmprNWNIbEh0bEpUblBaNGphT2g1M0FURDRDbmhiNXNDX2dlOWlMb3p2anpxaTR3QQ?oc=5"
+        },
+        {
+          "category": "🆕 新品发布",
+          "title": "iPhone 18 Pro and iPhone 18 Pro Max Price in India Announced: Check All Variants",
+          "title_cn": "iPhone宣布手机（印度）",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS203MGhtdFJiZjc5a2h2aEZJVzlwYUJ3R09NcUtreExzYlFjWE4xN3BDUmxpaGVXWEZIc1N0ZFJ6Q0lkN3VEcVYzbGMtd1BJODlTTjg0Q2paaHM4RzR3SE9LUnlkY1UzLXVFMnZjS0czaXczZTJXSmhQcndmUGpMSkVETnhvRjlUd2k2VjBhYnFaLUpaakxaQ3d3?oc=5"
         },
         {
           "category": "🎮 功能体验",
-          "title": "After the EU, Japan wants to open up iPhone notifications, fast pairing to third-party smartwatches",
-          "title_cn": "iPhone手机",
-          "source": "official",
-          "url": "https://www.androidauthority.com/japan-iphone-notifications-third-party-smartwatches-3748607/"
-        },
-        {
-          "category": "🐛 问题反馈",
-          "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing",
-          "title_cn": "荣耀、iPhone手机",
-          "source": "official",
-          "url": "https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/"
-        },
-        {
-          "category": "🆕 新品发布",
-          "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
-          "title_cn": "摩托罗拉、iPhone发布手机",
-          "source": "official",
-          "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/"
-        },
-        {
-          "category": "🆕 新品发布",
-          "title": "BGMI Air Launched in India for Android and iOS with a Smaller Download Size and Cross-Play Support",
-          "title_cn": "Android、iOS、BGMI发布（印度）",
+          "title": "iPhone 17 Pro vs iPhone 18 Pro: Check camera, battery, performance and price to see if Apple's new model is worth buying",
+          "title_cn": "苹果、iPhone 17 Pro、iPhone手机",
           "source": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXBZdks3OUk0ZHhpa2IycUJ6dGE3eHNJa3Q0cFhudkd2a3AwZTIzYWlGZy00UEpZYkdGVE9Ic1lmV0VKWC1JdGdTbFJXQUtzeE11bHJnbGVDX1hqOEdJYkw1MW51Z3BGTzh1XzFqblFyT3l3U21ic1g1YWppWDFtSHBB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOR21KMEZwNmdFOWU5SktXamJETjZTLURqcEl6eUp4eVE2a3NWc1VtM1o0eWpMOUxqeFd4eGJCYUg2czFoV18zNmZTejdvcmt2TVFUcG5wbUNDYlROLWVFRzhtRGtfMHZZNW53YUxMUExHdEp1SlNBV3lIa1JpcFVieUFvSkZWOThlWXhRbXZWVE1RSWdxTENSM240aFRMcHZ2OHJFdlFRUEFBbmR5T2E3ZGIzV2NPQ19oM2d6NlhneTczOGtlTy04TTc1ZE1Kc0VBVkNTZTZCdkxQQ3lvajd2b2RaLXhWY05oUVZndnJpZHpYV2tRN1hjVExNNl9BT2lmenfSAYcCQVVfeXFMTk1uQ2VINEYxb2J3UUhobEZwRkd3cmpsbS1senhrUGxPLV81MUtWQXQteDhscXVXeUl6SVZ4QnNkQ1YtUGNKTFhVSWlNM3ZOS19Sa3U2OFVqODVPV2ZXVjFiYzlTYlMzdGd6NDNuWGFRajVNaGxHOGZSODNvdjl5RVJRYllPVnhNLXloakZtUlZGYWduMXlNZXA5UGxRSTJPUUVVTy15YXhlR19PSjk5MDJCaGlyS3V2YmtWLV9PWG94R2RxNU4zWnFEdFJpaEVMYzh5T25hVnRtcThpSFZ4X2o1X0RtQ0N0UUVBZ3JmMDk3ZDNZeGd1djQ1ZG40NGFDVHc2Y3ZzR28?oc=5"
+        },
+        {
+          "category": "🆕 新品发布",
+          "title": "iPhone 18 launch in 3 months: India price, full specs and everything else leaked so far",
+          "title_cn": "iPhone发布手机",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNXc4WTR0TnQwa05OUndSazlyLUhZZHNOVDZpY1hmVkM2QUVrNHdNOUhwa2Q3d1pmZmNLSGJBeUp0RmRLSDF3MWRCM2hlWHR1MWI0cnNZQnBPNUg0SlR5WjVEMXZvMElvT3cyUlBsYlRMZExYUEJyY1I0azA1VHUtbjVmOXotRmlaNE1UWXlQSXQ5eTZFSkFGaW9zbDRlVUxyLUdmNlYtUmZtUmhGU3ZDSEhtYVBBU3JDZ2hULW1kNzJHWGN3VklOVVc5N3FTX1ZCek1yc3pKQXZGY3YtRW14ZlBDNS1iUVXSAewBQVVfeXFMUFJJbDI4S29BYWI2amF5aHNrdy15WHZ3WW1zUzRZZEdIa1ZJNHZzZjlIamN1V0xlT2FXdUY2RDQ5aWhLTFRKQlRMMGNSODNzZm5RNV9SLVFNSTdDeGIydGhpa0g4M0prTDlyQl9hdThfb3Q1eEt1bmNraVNvclYwdUxnVW9ZUVctOF9lRlkzbm5ZbFZxNTdmQ0tOeHV2cjkzTlZFWE82YVE5UzhvbkY0aUZuSkhsVXRQTEd3RG9tSkd5amYyTHF5UEUweFludWdoUk5IVHpDZG9JdmtxSHh2Q2lKeEZTVHh0czdoZ0k?oc=5"
+        },
+        {
+          "category": "📊 市场数据",
+          "title": "iPhone Prices Rise, Discounts Shrink: Is India Falling Out of Love as Sales Drop Up to 30%?",
+          "title_cn": "iPhone手机",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWOGQ5S2RkV3N2M0ZybDBFMzk4YXlLOS1BNGRvUXVuc1FyaHNVRzh1QVRZWGgxbnZQNVV4eG90RUpPdEtXV1hSMzNJR1ZoRC04cTh1OGRwQ1p3TmdDQUpBTXJidndCM0JOTHRYcUZ0U1ZobGNxNTlKeHY1SQ?oc=5"
+        },
+        {
+          "category": "🆕 新品发布",
+          "title": "Apple iPhone 18 Launching Soon: Expected India Price, Features, Specifications And More",
+          "title_cn": "苹果、iPhone即将发布手机",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkRlc0R2OHoxZmluU0pKR1k4NmU2cVZ3cWpxa2w0WkFGTUF3TGZpYm5aWFdGcEZZZFNOTmRaWk41Rk1hZGtLUzVibWhRRS1iWmp5ZTF2YnJkb1FLUWRkRkpVMHJrbE8yeWtaZ2RmVEtHV2NMbkxUQzZWUHlwV0F6cV81ZG84VHpicjVScFpHOHhhcnZlNnZ2ZkhaZTI2emxYcXkwYVk5UnlvWUdJeWtMNEtJQ1QyZWNhWHE5ZA?oc=5"
+        },
+        {
+          "category": "🎮 功能体验",
+          "title": "Apple iPhone Duo Goes on Sale in India Today: Price, Offers and Availability",
+          "title_cn": "苹果、iPhone手机（印度）",
+          "source": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXllZDM1NFVPS0g3S2J1YzlYelgxTWlpR1l2M3FpeWV4bUhjZmFGLVBRUzBGRnRzdVJVandnQ0R0ZjhNUW5lWDkxQ0M5T083di16WGg1aHpCZ0JfT04tOEF0VzRCYjNTOFVlV1FjYXFQM21VNDcyc0Fhc0JiOFB0VV91T2kwSXhCTTJkY1A4bUhFQ3VpOFNPcDc0Z19OTHRRUTR2Sg?oc=5"
         }
       ],
       "top_posts": [
@@ -380,5 +372,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-21T16:01:48.024160"
+  "last_updated": "2026-12-22T14:31:22.977979"
 }
