@@ -1,20 +1,20 @@
 {
   "brands": {
-    "Apple": 219,
-    "Samsung": 156,
+    "Apple": 226,
+    "Samsung": 149,
     "Xiaomi": 87,
     "OnePlus": 66,
-    "Motorola": 62,
-    "Google": 60,
-    "Oppo": 58,
-    "Vivo": 42,
-    "Realme": 30,
-    "Nothing": 26,
-    "iQOO": 25,
-    "Nokia": 11,
+    "Motorola": 63,
+    "Google": 57,
+    "Oppo": 55,
+    "Vivo": 46,
+    "Nothing": 38,
+    "Realme": 32,
+    "iQOO": 26,
+    "Nokia": 9,
     "Lava": 7,
     "Infinix": 6,
-    "Tecno": 3,
+    "Tecno": 5,
     "Micromax": 1
   }
 }
