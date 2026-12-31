@@ -2,174 +2,166 @@
   "analyses": [
     {
       "period_start": "2010-02-17T20:13:54+00:00",
-      "period_end": "2026-12-30T14:30:22",
-      "posts_analyzed": 692,
+      "period_end": "2026-12-31T14:30:21",
+      "posts_analyzed": 389,
       "provider": "rule",
-      "summary": "本期监测到最受关注的品牌为：Apple(157次提及)、Samsung(91次提及)、Google(36次提及)、Xiaomi(32次提及)、Vivo(30次提及)。操作系统讨论热度：Android(121次)、iOS(20次)、HarmonyOS(15次)。热门讨论话题包括：iphone、launch、android等。整体情感倾向：正面12%、负面3%、中性84%。",
+      "summary": "本期监测到最受关注的品牌为：Apple(98次提及)、Samsung(35次提及)、Google(33次提及)、Motorola(16次提及)、Xiaomi(9次提及)。操作系统讨论热度：Android(80次)、iOS(11次)、HarmonyOS(1次)。热门讨论话题包括：google、android、iphone等。整体情感倾向：正面15%、负面6%、中性79%。",
       "hot_topics": [
         {
-          "topic": "iphone",
-          "description": "U.S. sues Apple, accusing it of maintaining an iPhone monopoly",
+          "topic": "google",
+          "description": "Google will allow only apps from verified developers to be installed on Android",
           "heat": "high",
-          "count": 114
-        },
-        {
-          "topic": "launch",
-          "description": "Nokia launches DIY repairable budget Android phone",
-          "heat": "high",
-          "count": 91
+          "count": 55
         },
         {
           "topic": "android",
           "description": "Google will allow only apps from verified developers to be installed on Android",
           "heat": "high",
-          "count": 89
+          "count": 52
         },
         {
-          "topic": "galaxy",
-          "description": "Samsung Galaxy S28 Ultra Could Feature Two 200-Megapixel Cameras to Compete With",
+          "topic": "iphone",
+          "description": "U.S. sues Apple, accusing it of maintaining an iPhone monopoly",
           "heat": "high",
-          "count": 83
-        },
-        {
-          "topic": "pro",
-          "description": "Android Developer Verification: Threat masquerading as protection",
-          "heat": "high",
-          "count": 72
-        },
-        {
-          "topic": "google",
-          "description": "Google will allow only apps from verified developers to be installed on Android",
-          "heat": "high",
-          "count": 64
-        },
-        {
-          "topic": "smartphone",
-          "description": "Mozilla to sell '$25' Firefox OS smartphones in India",
-          "heat": "high",
-          "count": 64
-        },
-        {
-          "topic": "price",
-          "description": "Vivo T6 Lite 5G India Launch Date, Price and Key Specifications Leaked Online",
-          "heat": "high",
-          "count": 62
+          "count": 40
         },
         {
           "topic": "apple",
           "description": "U.S. sues Apple, accusing it of maintaining an iPhone monopoly",
           "heat": "high",
-          "count": 62
+          "count": 35
         },
         {
-          "topic": "samsung",
-          "description": "Samsung Galaxy S28 Ultra Could Feature Two 200-Megapixel Cameras to Compete With",
+          "topic": "pixel",
+          "description": "Accidental Google Pixel Lock Screen Bypass",
           "heat": "high",
-          "count": 53
+          "count": 33
+        },
+        {
+          "topic": "2026",
+          "description": "Best-sounding phones and tablets we tested in 2026",
+          "heat": "high",
+          "count": 30
+        },
+        {
+          "topic": "pro",
+          "description": "Android Developer Verification: Threat masquerading as protection",
+          "heat": "high",
+          "count": 27
+        },
+        {
+          "topic": "galaxy",
+          "description": "Samsung Galaxy Fit 4 Price, Specifications and Launch Timeline Leaked Online: Wh",
+          "heat": "high",
+          "count": 25
+        },
+        {
+          "topic": "mobile",
+          "description": "Restricting AI agents in mobile operating systems platforms from capturing data",
+          "heat": "high",
+          "count": 24
+        },
+        {
+          "topic": "2027",
+          "description": "PS Plus Monthly Games for January 2027 Announced: Ghost of Yotei Legends, Party ",
+          "heat": "high",
+          "count": 21
         }
       ],
       "brand_sentiment": {
-        "Apple": {
-          "sentiment": "positive",
-          "reason": "正面18条/负面5条/中性134条 (共157条提及)"
-        },
-        "Samsung": {
-          "sentiment": "positive",
-          "reason": "正面15条/负面4条/中性72条 (共91条提及)"
-        },
-        "Motorola": {
-          "sentiment": "positive",
-          "reason": "正面2条/负面1条/中性25条 (共28条提及)"
-        },
-        "iQOO": {
-          "sentiment": "positive",
-          "reason": "正面5条/负面2条/中性9条 (共16条提及)"
-        },
-        "Google": {
-          "sentiment": "neutral",
-          "reason": "正面4条/负面4条/中性28条 (共36条提及)"
-        },
         "Vivo": {
-          "sentiment": "positive",
-          "reason": "正面3条/负面1条/中性26条 (共30条提及)"
+          "sentiment": "neutral",
+          "reason": "正面1条/负面1条/中性4条 (共6条提及)"
         },
         "Oppo": {
-          "sentiment": "positive",
-          "reason": "正面3条/负面1条/中性21条 (共25条提及)"
+          "sentiment": "neutral",
+          "reason": "正面1条/负面1条/中性5条 (共7条提及)"
         },
         "Nokia": {
           "sentiment": "neutral",
           "reason": "正面0条/负面0条/中性3条 (共3条提及)"
         },
+        "Realme": {
+          "sentiment": "negative",
+          "reason": "正面0条/负面1条/中性1条 (共2条提及)"
+        },
+        "Xiaomi": {
+          "sentiment": "positive",
+          "reason": "正面3条/负面0条/中性6条 (共9条提及)"
+        },
+        "Samsung": {
+          "sentiment": "positive",
+          "reason": "正面7条/负面5条/中性23条 (共35条提及)"
+        },
+        "Apple": {
+          "sentiment": "positive",
+          "reason": "正面8条/负面2条/中性88条 (共98条提及)"
+        },
+        "Google": {
+          "sentiment": "negative",
+          "reason": "正面4条/负面6条/中性23条 (共33条提及)"
+        },
+        "Motorola": {
+          "sentiment": "positive",
+          "reason": "正面3条/负面1条/中性12条 (共16条提及)"
+        },
+        "iQOO": {
+          "sentiment": "negative",
+          "reason": "正面1条/负面2条/中性3条 (共6条提及)"
+        },
         "Micromax": {
           "sentiment": "neutral",
           "reason": "正面0条/负面0条/中性1条 (共1条提及)"
         },
-        "Xiaomi": {
-          "sentiment": "positive",
-          "reason": "正面3条/负面1条/中性28条 (共32条提及)"
-        },
         "Nothing": {
           "sentiment": "positive",
-          "reason": "正面1条/负面0条/中性21条 (共22条提及)"
+          "reason": "正面1条/负面0条/中性1条 (共2条提及)"
         },
         "Lava": {
           "sentiment": "neutral",
-          "reason": "正面0条/负面0条/中性6条 (共6条提及)"
-        },
-        "Realme": {
-          "sentiment": "negative",
-          "reason": "正面0条/负面1条/中性17条 (共18条提及)"
+          "reason": "正面0条/负面0条/中性1条 (共1条提及)"
         },
         "OnePlus": {
           "sentiment": "positive",
-          "reason": "正面6条/负面1条/中性23条 (共30条提及)"
-        },
-        "Tecno": {
-          "sentiment": "neutral",
-          "reason": "正面0条/负面0条/中性1条 (共1条提及)"
-        },
-        "Infinix": {
-          "sentiment": "neutral",
-          "reason": "正面0条/负面0条/中性1条 (共1条提及)"
+          "reason": "正面4条/负面1条/中性2条 (共7条提及)"
         }
       },
       "key_insights": [
         "品牌声量前三：Apple, Samsung, Google",
-        "讨论最热的关键词：iphone, launch, android, galaxy, pro",
+        "讨论最热的关键词：google, android, iphone, apple, pixel",
         "OS 话题热度：Android, iOS, HarmonyOS"
       ],
       "trending_keywords": [
-        "iphone",
-        "launch",
-        "android",
-        "galaxy",
-        "pro",
         "google",
-        "smartphone",
-        "price",
+        "android",
+        "iphone",
         "apple",
-        "samsung",
-        "battery",
-        "2026",
-        "2027",
         "pixel",
-        "oneplus"
+        "2026",
+        "pro",
+        "galaxy",
+        "mobile",
+        "2027",
+        "operating",
+        "smartphone",
+        "system",
+        "app",
+        "samsung"
       ],
       "id": 1
     },
     {
       "id": 1,
       "period_start": "2010-02-17T20:13:54+00:00",
-      "period_end": "2026-12-30T14:30:22",
-      "summary": "本期监测到最受关注的品牌为：Apple(157次提及)、Samsung(91次提及)、Google(36次提及)、Xiaomi(32次提及)、Vivo(30次提及)。操作系统讨论热度：Android(121次)、iOS(20次)、HarmonyOS(15次)。热门讨论话题包括：iphone、launch、android等。整体情感倾向：正面12%、负面3%、中性84%。",
-      "hot_topics": "[{\"topic\": \"iphone\", \"description\": \"U.S. sues Apple, accusing it of maintaining an iPhone monopoly\", \"heat\": \"high\", \"count\": 114}, {\"topic\": \"launch\", \"description\": \"Nokia launches DIY repairable budget Android phone\", \"heat\": \"high\", \"count\": 91}, {\"topic\": \"android\", \"description\": \"Google will allow only apps from verified developers to be installed on Android\", \"heat\": \"high\", \"count\": 89}, {\"topic\": \"galaxy\", \"description\": \"Samsung Galaxy S28 Ultra Could Feature Two 200-Megapixel Cameras to Compete With\", \"heat\": \"high\", \"count\": 83}, {\"topic\": \"pro\", \"description\": \"Android Developer Verification: Threat masquerading as protection\", \"heat\": \"high\", \"count\": 72}, {\"topic\": \"google\", \"description\": \"Google will allow only apps from verified developers to be installed on Android\", \"heat\": \"high\", \"count\": 64}, {\"topic\": \"smartphone\", \"description\": \"Mozilla to sell '$25' Firefox OS smartphones in India\", \"heat\": \"high\", \"count\": 64}, {\"topic\": \"price\", \"description\": \"Vivo T6 Lite 5G India Launch Date, Price and Key Specifications Leaked Online\", \"heat\": \"high\", \"count\": 62}, {\"topic\": \"apple\", \"description\": \"U.S. sues Apple, accusing it of maintaining an iPhone monopoly\", \"heat\": \"high\", \"count\": 62}, {\"topic\": \"samsung\", \"description\": \"Samsung Galaxy S28 Ultra Could Feature Two 200-Megapixel Cameras to Compete With\", \"heat\": \"high\", \"count\": 53}]",
-      "brand_sentiment": "{\"Apple\": {\"sentiment\": \"positive\", \"reason\": \"正面18条/负面5条/中性134条 (共157条提及)\"}, \"Samsung\": {\"sentiment\": \"positive\", \"reason\": \"正面15条/负面4条/中性72条 (共91条提及)\"}, \"Motorola\": {\"sentiment\": \"positive\", \"reason\": \"正面2条/负面1条/中性25条 (共28条提及)\"}, \"iQOO\": {\"sentiment\": \"positive\", \"reason\": \"正面5条/负面2条/中性9条 (共16条提及)\"}, \"Google\": {\"sentiment\": \"neutral\", \"reason\": \"正面4条/负面4条/中性28条 (共36条提及)\"}, \"Vivo\": {\"sentiment\": \"positive\", \"reason\": \"正面3条/负面1条/中性26条 (共30条提及)\"}, \"Oppo\": {\"sentiment\": \"positive\", \"reason\": \"正面3条/负面1条/中性21条 (共25条提及)\"}, \"Nokia\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性3条 (共3条提及)\"}, \"Micromax\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}, \"Xiaomi\": {\"sentiment\": \"positive\", \"reason\": \"正面3条/负面1条/中性28条 (共32条提及)\"}, \"Nothing\": {\"sentiment\": \"positive\", \"reason\": \"正面1条/负面0条/中性21条 (共22条提及)\"}, \"Lava\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性6条 (共6条提及)\"}, \"Realme\": {\"sentiment\": \"negative\", \"reason\": \"正面0条/负面1条/中性17条 (共18条提及)\"}, \"OnePlus\": {\"sentiment\": \"positive\", \"reason\": \"正面6条/负面1条/中性23条 (共30条提及)\"}, \"Tecno\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}, \"Infinix\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}}",
-      "key_insights": "[\"品牌声量前三：Apple, Samsung, Google\", \"讨论最热的关键词：iphone, launch, android, galaxy, pro\", \"OS 话题热度：Android, iOS, HarmonyOS\"]",
-      "trending_keywords": "[\"iphone\", \"launch\", \"android\", \"galaxy\", \"pro\", \"google\", \"smartphone\", \"price\", \"apple\", \"samsung\", \"battery\", \"2026\", \"2027\", \"pixel\", \"oneplus\"]",
-      "posts_analyzed": 692,
+      "period_end": "2026-12-31T14:30:21",
+      "summary": "本期监测到最受关注的品牌为：Apple(98次提及)、Samsung(35次提及)、Google(33次提及)、Motorola(16次提及)、Xiaomi(9次提及)。操作系统讨论热度：Android(80次)、iOS(11次)、HarmonyOS(1次)。热门讨论话题包括：google、android、iphone等。整体情感倾向：正面15%、负面6%、中性79%。",
+      "hot_topics": "[{\"topic\": \"google\", \"description\": \"Google will allow only apps from verified developers to be installed on Android\", \"heat\": \"high\", \"count\": 55}, {\"topic\": \"android\", \"description\": \"Google will allow only apps from verified developers to be installed on Android\", \"heat\": \"high\", \"count\": 52}, {\"topic\": \"iphone\", \"description\": \"U.S. sues Apple, accusing it of maintaining an iPhone monopoly\", \"heat\": \"high\", \"count\": 40}, {\"topic\": \"apple\", \"description\": \"U.S. sues Apple, accusing it of maintaining an iPhone monopoly\", \"heat\": \"high\", \"count\": 35}, {\"topic\": \"pixel\", \"description\": \"Accidental Google Pixel Lock Screen Bypass\", \"heat\": \"high\", \"count\": 33}, {\"topic\": \"2026\", \"description\": \"Best-sounding phones and tablets we tested in 2026\", \"heat\": \"high\", \"count\": 30}, {\"topic\": \"pro\", \"description\": \"Android Developer Verification: Threat masquerading as protection\", \"heat\": \"high\", \"count\": 27}, {\"topic\": \"galaxy\", \"description\": \"Samsung Galaxy Fit 4 Price, Specifications and Launch Timeline Leaked Online: Wh\", \"heat\": \"high\", \"count\": 25}, {\"topic\": \"mobile\", \"description\": \"Restricting AI agents in mobile operating systems platforms from capturing data\", \"heat\": \"high\", \"count\": 24}, {\"topic\": \"2027\", \"description\": \"PS Plus Monthly Games for January 2027 Announced: Ghost of Yotei Legends, Party \", \"heat\": \"high\", \"count\": 21}]",
+      "brand_sentiment": "{\"Vivo\": {\"sentiment\": \"neutral\", \"reason\": \"正面1条/负面1条/中性4条 (共6条提及)\"}, \"Oppo\": {\"sentiment\": \"neutral\", \"reason\": \"正面1条/负面1条/中性5条 (共7条提及)\"}, \"Nokia\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性3条 (共3条提及)\"}, \"Realme\": {\"sentiment\": \"negative\", \"reason\": \"正面0条/负面1条/中性1条 (共2条提及)\"}, \"Xiaomi\": {\"sentiment\": \"positive\", \"reason\": \"正面3条/负面0条/中性6条 (共9条提及)\"}, \"Samsung\": {\"sentiment\": \"positive\", \"reason\": \"正面7条/负面5条/中性23条 (共35条提及)\"}, \"Apple\": {\"sentiment\": \"positive\", \"reason\": \"正面8条/负面2条/中性88条 (共98条提及)\"}, \"Google\": {\"sentiment\": \"negative\", \"reason\": \"正面4条/负面6条/中性23条 (共33条提及)\"}, \"Motorola\": {\"sentiment\": \"positive\", \"reason\": \"正面3条/负面1条/中性12条 (共16条提及)\"}, \"iQOO\": {\"sentiment\": \"negative\", \"reason\": \"正面1条/负面2条/中性3条 (共6条提及)\"}, \"Micromax\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}, \"Nothing\": {\"sentiment\": \"positive\", \"reason\": \"正面1条/负面0条/中性1条 (共2条提及)\"}, \"Lava\": {\"sentiment\": \"neutral\", \"reason\": \"正面0条/负面0条/中性1条 (共1条提及)\"}, \"OnePlus\": {\"sentiment\": \"positive\", \"reason\": \"正面4条/负面1条/中性2条 (共7条提及)\"}}",
+      "key_insights": "[\"品牌声量前三：Apple, Samsung, Google\", \"讨论最热的关键词：google, android, iphone, apple, pixel\", \"OS 话题热度：Android, iOS, HarmonyOS\"]",
+      "trending_keywords": "[\"google\", \"android\", \"iphone\", \"apple\", \"pixel\", \"2026\", \"pro\", \"galaxy\", \"mobile\", \"2027\", \"operating\", \"smartphone\", \"system\", \"app\", \"samsung\"]",
+      "posts_analyzed": 389,
       "provider": "rule",
-      "created_at": "2026-12-30 14:39:50"
+      "created_at": "2026-12-31 14:53:43"
     }
   ]
 }
